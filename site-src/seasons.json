@@ -180,7 +180,7 @@
     {
       "number": 3,
       "name": "Spawn Dome",
-      "description": "The archived community forum calls this season Spawn Dome. The earlier Wix page lists it as Coastal Craft and describes the arrival of commerce. Its static map preserves a view of the settlement and surrounding terrain.",
+      "description": "Spawn Dome opened on March 15, 2017. The historical record describes the arrival of commerce, and the surviving world map shows the settlement and its surrounding terrain.",
       "start": "2017-03-15",
       "cover": {
         "src": "/assets/seasons/season-3/gallery/01.webp",
@@ -214,7 +214,7 @@
     {
       "number": 4,
       "name": "Mesa Plateau",
-      "description": "The archived community forum calls this season Mesa Plateau. Wix lists it as Coastal Craft and announced its launch on October 7, 2017. The surviving screenshots show the spawn plaza and builds across colorful mesa terrain.",
+      "description": "Mesa Plateau launched on October 7, 2017. Surviving screenshots show the spawn plaza and community builds across colorful mesa terrain.",
       "start": "2017-10-07",
       "logo": {
         "src": "/assets/seasons/shared/original-logo.webp",

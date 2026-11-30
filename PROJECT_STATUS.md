@@ -34,8 +34,8 @@ All ten season profiles and ten season galleries are implemented. Season 9 has O
 |---|---|---|---|---|---|---|---:|
 | 1 | Coastal Adventures | No official logo | Community build | Origin story | Unavailable | Screenshots | 3 |
 | 2 | Mighty Mesa | No official logo | In-game map wall | Early season archive | Unavailable | Screenshots | 7 |
-| 3 | Spawn Dome | No official logo | Static Wix map | March 15, 2017; commerce; Wix label Coastal Craft | Unavailable | Static map | 0 |
-| 4 | Mesa Plateau | Shared orange banner | Spawn plaza | October 7, 2017 launch; Wix label Coastal Craft | Unavailable | Screenshots | 16 |
+| 3 | Spawn Dome | No official logo | Static Wix map | March 15, 2017; commerce | Unavailable | Static map | 0 |
+| 4 | Mesa Plateau | Shared orange banner | Spawn plaza | October 7, 2017 launch | Unavailable | Screenshots | 16 |
 | 5 | Distant Lands | Shared orange banner | Coastal ship | Island settlement; announced August 2, 2018 | Unavailable | Screenshots | 9 |
 | 6 | Savanna Isles | Shared orange banner | Original title artwork | Limited to surviving artwork | Unavailable | Title artwork | 0 |
 | 7 | Triad Shores | Tricolor banner | Coastal harbor | Surviving world imagery and branding | Unavailable | Screenshots | 15 |
@@ -45,7 +45,7 @@ All ten season profiles and ten season galleries are implemented. Season 9 has O
 
 ### Sources and unresolved history
 
-- Wix early season pages, the Season 4 announcement and the Season 5 launch announcement supplied the early season names, dates, descriptions and original Season 3 map. Generic images reused on the Wix season pages were excluded. The Wix label for Seasons 3 and 4 is recorded alongside the later Discord archive titles. Season 5’s date records publication of the launch announcement. Closing dates and other opening dates remain unverified.
+- Wix early season pages, the Season 4 announcement and the Season 5 launch announcement supplied the early season names, dates, descriptions and original Season 3 map. Generic images reused on the Wix season pages were excluded. The owner confirmed Spawn Dome and Mesa Plateau as the official names for Seasons 3 and 4. The older Wix pages used the general Coastal Craft label. Season 5’s date records publication of the launch announcement. Closing dates and other opening dates remain unverified.
 - The Google Sites home and About pages were accessible and corroborated the community background. Their public navigation exposed no historical season collection. The separate old Desktop checkout was absent at the specified path.
 - The completed local Discord screenshot archive provided season labels and images. The manifest lists 149 media records and no exact duplicate groups. Five same-scene or repeat assets were held from the gallery selection, including the Wix and Discord overlaps for Seasons 3–5, the alternate Triad Shores mushroom build view, and the duplicate Season 8 spawn map. Repeated emblems, unverified artwork, potentially private or unreadable signs, desktop UI captures and videos were excluded. Contributor names and Discord message metadata were omitted pending approval. The archive was left untouched.
 - Five owner-supplied attachments were used with their confirmed assignments. Seasons 4–6 share one optimized logo asset. The Season 10 approved panorama and emblem were reused. Owners may confirm whether further screenshots, captions, attribution, historical dates or milestones can be published.
@@ -54,7 +54,7 @@ All ten season profiles and ten season galleries are implemented. Season 9 has O
 
 - The galleries contain 101 screenshots and renderings plus three historical-artwork items. Newly optimized assets total approximately 24.0 MB. The public site uses WebP thumbnails and larger WebP views, except where an existing optimized image is reused. Original supplied attachments and the source inventory were preserved outside the public repository.
 - Season dates, logos, covers, map links, galleries and current status are maintained in `site-src/seasons.json`. Generate pages with `node scripts/build-site.mjs` as usual.
-- Local checks covered 29 routes, 208 gallery image paths, historical logo assignments, coordinate redirects, and desktop and mobile Chromium gallery controls. Check the deployed archive, season pages, legacy entry points and interactive viewers after push. The historical Wix sources and unresolved labels require owner review before asserting a single official period name for Seasons 3 and 4.
+- Local checks covered 29 routes, 208 gallery image paths, historical logo assignments, coordinate redirects, and desktop and mobile Chromium gallery controls. Check the deployed archive, season pages, legacy entry points and interactive viewers after push.
 
 ## Future phases
 
