@@ -16,7 +16,7 @@ GitHub Pages publishes `master` from the repository root. The site uses static H
 - `index.html` contains the shared header, footer and Phase 1 landing sections. Keep navigation and footer markup in one place while the homepage is the only community page.
 - `home.css` contains Coastal Hybrid tokens and reusable layout, banner, button, card, gallery, breadcrumb and status styles. Deep Ocean anchors the layout with Coastal Teal actions, Mesa Clay details, Sandstone headings and Sea Foam text.
 - `assets/site.js` enhances the native navigation disclosures with a mobile menu, Escape handling and anchor focus. Links remain accessible with JavaScript disabled.
-- `assets/` holds the existing favicon and verified world map imagery plus the approved Season 10 emblem. Store a future spawn WebP in `assets/images/heroes/` and retain the original PNG under `assets/images/seasons/season-10/`.
+- `assets/` holds the existing favicon and verified world map imagery plus the approved Season 10 emblem. The spawn WebP lives in `assets/images/heroes/` and its original PNG is under `assets/images/seasons/season-10/`.
 - Primary navigation covers Home, Community, Worlds, Resources, News and Join Us. Forthcoming destinations use labeled homepage sections. Future pages should use the same visual classes and centralize header and footer markup when the second community page is introduced.
 
 ## Development

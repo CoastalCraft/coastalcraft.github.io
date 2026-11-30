@@ -6,7 +6,7 @@ Implemented the static Coastal Hybrid homepage with responsive navigation, equal
 
 Reused the website favicon, Season 10 and Season 9 map art, season and dimension links and map help content. The Season 1 history comes from its published-page source in the seasonal checkout. The approved Season 10 emblem and owner-supplied Minecraft Realm Portal Discord invite come from the Documents reference checkout. The invite serves as the existing application route. Current requirements, staff, guidelines, news and contact information were unavailable for publication.
 
-The requested Season 10 spawn screenshot was absent from the attachment. The homepage hero temporarily uses the existing Season 10 Overworld map and identifies it as such. Replace it when the original PNG is provided, crop the Windows title bar from the WebP derivative and adjust the CSS focal point for desktop and mobile.
+The owner-supplied Season 10 Overworld spawn screenshot now appears in the homepage hero, season feature and social preview. The original PNG is preserved. The supplied screenshot had no window chrome, so the WebP derivative retains the full scenery and CSS controls its crop and overlays.
 
 The separately named Desktop legacy checkout was absent at its listed path. Production, the legacy Google Site and the historical Wix site could not be reached from the available web and shell lookups. The existing website README is the source for the Pages branch and directory configuration. The current links were checked against local season checkouts.
 
