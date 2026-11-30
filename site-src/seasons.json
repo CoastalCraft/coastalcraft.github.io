@@ -1,0 +1,1654 @@
+{
+  "current": 10,
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Coastal Adventures",
+      "description": "Coastal Adventures began with Hybrinit, who recruited players through the old Minecraft forums. The first season survives in screenshots and the community’s origin story. The original world backups have been lost.",
+      "cover": {
+        "src": "/assets/seasons/season-1/gallery/01.webp",
+        "width": 1280,
+        "height": 719,
+        "alt": "Coastal Adventures community screenshot 1"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-1/gallery/01.webp",
+          "width": 1280,
+          "height": 719,
+          "alt": "Coastal Adventures community screenshot 1",
+          "thumb": {
+            "src": "/assets/seasons/season-1/thumbnails/01.webp",
+            "width": 520,
+            "height": 292,
+            "alt": "Coastal Adventures community screenshot 1"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-1/gallery/02.webp",
+          "width": 1280,
+          "height": 719,
+          "alt": "Coastal Adventures community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-1/thumbnails/02.webp",
+            "width": 520,
+            "height": 292,
+            "alt": "Coastal Adventures community screenshot 2"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-1/gallery/03.webp",
+          "width": 1280,
+          "height": 719,
+          "alt": "Coastal Adventures community screenshot 3",
+          "thumb": {
+            "src": "/assets/seasons/season-1/thumbnails/03.webp",
+            "width": 520,
+            "height": 292,
+            "alt": "Coastal Adventures community screenshot 3"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "resources": [
+        [
+          "Read the original Season 1 story",
+          "/season-1/"
+        ]
+      ],
+      "coverThumb": {
+        "src": "/assets/seasons/season-1/thumbnails/01.webp",
+        "width": 520,
+        "height": 292,
+        "alt": "Coastal Adventures community screenshot 1"
+      }
+    },
+    {
+      "number": 2,
+      "name": "Mighty Mesa",
+      "description": "The early Wix archive identifies this world as Mighty Mesa. Its surviving images show a map wall, settlements and decorated interiors.",
+      "cover": {
+        "src": "/assets/seasons/season-2/gallery/02.webp",
+        "width": 1800,
+        "height": 832,
+        "alt": "Mighty Mesa community screenshot 2"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-2/gallery/01.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 1",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/01.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 1"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/02.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/02.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 2"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/03.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 5",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/03.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 5"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/04.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 6",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/04.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 6"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/05.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 7",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/05.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 7"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/06.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/06.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 9"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-2/gallery/07.webp",
+          "width": 1800,
+          "height": 832,
+          "alt": "Mighty Mesa community screenshot 10",
+          "thumb": {
+            "src": "/assets/seasons/season-2/thumbnails/07.webp",
+            "width": 520,
+            "height": 240,
+            "alt": "Mighty Mesa community screenshot 10"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-2/thumbnails/02.webp",
+        "width": 520,
+        "height": 240,
+        "alt": "Mighty Mesa community screenshot 2"
+      }
+    },
+    {
+      "number": 3,
+      "name": "Spawn Dome",
+      "description": "The archived community forum calls this season Spawn Dome. The earlier Wix page lists it as Coastal Craft and describes the arrival of commerce. Its static map preserves a view of the settlement and surrounding terrain.",
+      "start": "2017-03-15",
+      "cover": {
+        "src": "/assets/seasons/season-3/gallery/01.webp",
+        "width": 1440,
+        "height": 688,
+        "alt": "Static world map from the Season 3 historical page"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-3/gallery/01.webp",
+          "width": 1440,
+          "height": 688,
+          "alt": "Static world map from the Season 3 historical page",
+          "thumb": {
+            "src": "/assets/seasons/season-3/thumbnails/01.webp",
+            "width": 520,
+            "height": 248,
+            "alt": "Static world map from the Season 3 historical page"
+          },
+          "artwork": true
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-3/thumbnails/01.webp",
+        "width": 520,
+        "height": 248,
+        "alt": "Static world map from the Season 3 historical page"
+      }
+    },
+    {
+      "number": 4,
+      "name": "Mesa Plateau",
+      "description": "The archived community forum calls this season Mesa Plateau. Wix lists it as Coastal Craft and announced its launch on October 7, 2017. The surviving screenshots show the spawn plaza and builds across colorful mesa terrain.",
+      "start": "2017-10-07",
+      "logo": {
+        "src": "/assets/seasons/shared/original-logo.webp",
+        "width": 708,
+        "height": 702,
+        "alt": "Original orange-banner Coastal Craft logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-4/gallery/02.webp",
+        "width": 520,
+        "height": 470,
+        "alt": "Mesa Plateau community screenshot 2"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-4/gallery/01.webp",
+          "width": 1277,
+          "height": 654,
+          "alt": "Mesa Plateau community screenshot 1",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/01.webp",
+            "width": 520,
+            "height": 266,
+            "alt": "Mesa Plateau community screenshot 1"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/02.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/02.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 2"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/03.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 3",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/03.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 3"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/04.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 4",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/04.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 4"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/05.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 5",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/05.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 5"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/06.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 6",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/06.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 6"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/07.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 7",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/07.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 7"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/08.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 8",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/08.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 8"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/09.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/09.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 9"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/10.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 10",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/10.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 10"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/11.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 11",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/11.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 11"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/12.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 12",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/12.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 12"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/13.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 13",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/13.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 13"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/14.webp",
+          "width": 520,
+          "height": 470,
+          "alt": "Mesa Plateau community screenshot 14",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/14.webp",
+            "width": 520,
+            "height": 470,
+            "alt": "Mesa Plateau community screenshot 14"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/15.webp",
+          "width": 1548,
+          "height": 875,
+          "alt": "Mesa Plateau community screenshot 15",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/15.webp",
+            "width": 520,
+            "height": 294,
+            "alt": "Mesa Plateau community screenshot 15"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-4/gallery/16.webp",
+          "width": 1543,
+          "height": 878,
+          "alt": "Mesa Plateau community screenshot 16",
+          "thumb": {
+            "src": "/assets/seasons/season-4/thumbnails/16.webp",
+            "width": 520,
+            "height": 296,
+            "alt": "Mesa Plateau community screenshot 16"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-4/thumbnails/02.webp",
+        "width": 520,
+        "height": 470,
+        "alt": "Mesa Plateau community screenshot 2"
+      }
+    },
+    {
+      "number": 5,
+      "name": "Distant Lands",
+      "description": "The launch announcement described settling on an island with a broad plains area for a village. Distant Lands was already open when the announcement was published on August 2, 2018.",
+      "announcement": "2018-08-02",
+      "logo": {
+        "src": "/assets/seasons/shared/original-logo.webp",
+        "width": 708,
+        "height": 702,
+        "alt": "Original orange-banner Coastal Craft logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-5/gallery/01.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "Distant Lands community screenshot 1"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-5/gallery/01.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Distant Lands community screenshot 1",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/01.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Distant Lands community screenshot 1"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/02.webp",
+          "width": 1231,
+          "height": 820,
+          "alt": "Distant Lands community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/02.webp",
+            "width": 520,
+            "height": 346,
+            "alt": "Distant Lands community screenshot 2"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/03.webp",
+          "width": 1477,
+          "height": 848,
+          "alt": "Distant Lands community screenshot 3",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/03.webp",
+            "width": 520,
+            "height": 299,
+            "alt": "Distant Lands community screenshot 3"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/04.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Distant Lands community screenshot 4",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/04.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Distant Lands community screenshot 4"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/05.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Distant Lands community screenshot 5",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/05.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Distant Lands community screenshot 5"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/06.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Distant Lands community screenshot 6",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/06.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Distant Lands community screenshot 6"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/07.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Distant Lands community screenshot 7",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/07.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Distant Lands community screenshot 7"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/08.webp",
+          "width": 1800,
+          "height": 876,
+          "alt": "Distant Lands community screenshot 8",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/08.webp",
+            "width": 520,
+            "height": 253,
+            "alt": "Distant Lands community screenshot 8"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-5/gallery/09.webp",
+          "width": 1366,
+          "height": 745,
+          "alt": "Distant Lands community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-5/thumbnails/09.webp",
+            "width": 520,
+            "height": 284,
+            "alt": "Distant Lands community screenshot 9"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-5/thumbnails/01.webp",
+        "width": 520,
+        "height": 293,
+        "alt": "Distant Lands community screenshot 1"
+      }
+    },
+    {
+      "number": 6,
+      "name": "Savanna Isles",
+      "description": "Surviving Season 6 title artwork identifies the world as Savanna Isles and shows a savanna coastline.",
+      "logo": {
+        "src": "/assets/seasons/shared/original-logo.webp",
+        "width": 708,
+        "height": 702,
+        "alt": "Original orange-banner Coastal Craft logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-6/gallery/01.webp",
+        "width": 1440,
+        "height": 829,
+        "alt": "Original Savanna Isles title artwork over a savanna coast"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-6/gallery/01.webp",
+          "width": 1440,
+          "height": 829,
+          "alt": "Original Savanna Isles title artwork over a savanna coast",
+          "thumb": {
+            "src": "/assets/seasons/season-6/thumbnails/01.webp",
+            "width": 520,
+            "height": 299,
+            "alt": "Original Savanna Isles title artwork over a savanna coast"
+          },
+          "artwork": true
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-6/thumbnails/01.webp",
+        "width": 520,
+        "height": 299,
+        "alt": "Original Savanna Isles title artwork over a savanna coast"
+      }
+    },
+    {
+      "number": 7,
+      "name": "Triad Shores",
+      "description": "The tri-color season emblem and community archive preserve Triad Shores, including coastal builds, ships and landscaped settlements.",
+      "logo": {
+        "src": "/assets/seasons/season-7/logo.webp",
+        "width": 409,
+        "height": 406,
+        "alt": "Original Triad Shores tricolor logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-7/gallery/01.webp",
+        "width": 1366,
+        "height": 768,
+        "alt": "Triad Shores community screenshot 2"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-7/gallery/01.webp",
+          "width": 1366,
+          "height": 768,
+          "alt": "Triad Shores community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/01.webp",
+            "width": 520,
+            "height": 292,
+            "alt": "Triad Shores community screenshot 2"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/02.webp",
+          "width": 344,
+          "height": 463,
+          "alt": "Triad Shores community screenshot 3",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/02.webp",
+            "width": 344,
+            "height": 463,
+            "alt": "Triad Shores community screenshot 3"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/03.webp",
+          "width": 1800,
+          "height": 1005,
+          "alt": "Triad Shores community screenshot 4",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/03.webp",
+            "width": 520,
+            "height": 290,
+            "alt": "Triad Shores community screenshot 4"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/04.webp",
+          "width": 1800,
+          "height": 1037,
+          "alt": "Triad Shores community screenshot 5",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/04.webp",
+            "width": 520,
+            "height": 299,
+            "alt": "Triad Shores community screenshot 5"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/05.webp",
+          "width": 1800,
+          "height": 1062,
+          "alt": "Triad Shores community screenshot 7",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/05.webp",
+            "width": 520,
+            "height": 307,
+            "alt": "Triad Shores community screenshot 7"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/06.webp",
+          "width": 1800,
+          "height": 1163,
+          "alt": "Triad Shores community screenshot 8",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/06.webp",
+            "width": 520,
+            "height": 336,
+            "alt": "Triad Shores community screenshot 8"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/07.webp",
+          "width": 901,
+          "height": 509,
+          "alt": "Triad Shores community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/07.webp",
+            "width": 520,
+            "height": 294,
+            "alt": "Triad Shores community screenshot 9"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/08.webp",
+          "width": 677,
+          "height": 637,
+          "alt": "Triad Shores community screenshot 10",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/08.webp",
+            "width": 520,
+            "height": 489,
+            "alt": "Triad Shores community screenshot 10"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/09.webp",
+          "width": 767,
+          "height": 621,
+          "alt": "Triad Shores community screenshot 11",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/09.webp",
+            "width": 520,
+            "height": 421,
+            "alt": "Triad Shores community screenshot 11"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/10.webp",
+          "width": 552,
+          "height": 538,
+          "alt": "Triad Shores community screenshot 12",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/10.webp",
+            "width": 520,
+            "height": 507,
+            "alt": "Triad Shores community screenshot 12"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/11.webp",
+          "width": 658,
+          "height": 531,
+          "alt": "Triad Shores community screenshot 13",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/11.webp",
+            "width": 520,
+            "height": 420,
+            "alt": "Triad Shores community screenshot 13"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/12.webp",
+          "width": 851,
+          "height": 546,
+          "alt": "Triad Shores community screenshot 14",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/12.webp",
+            "width": 520,
+            "height": 334,
+            "alt": "Triad Shores community screenshot 14"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/13.webp",
+          "width": 695,
+          "height": 640,
+          "alt": "Triad Shores community screenshot 15",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/13.webp",
+            "width": 520,
+            "height": 479,
+            "alt": "Triad Shores community screenshot 15"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/14.webp",
+          "width": 925,
+          "height": 640,
+          "alt": "Triad Shores community screenshot 16",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/14.webp",
+            "width": 520,
+            "height": 360,
+            "alt": "Triad Shores community screenshot 16"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-7/gallery/15.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Triad Shores community screenshot 17",
+          "thumb": {
+            "src": "/assets/seasons/season-7/thumbnails/15.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Triad Shores community screenshot 17"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-7/thumbnails/01.webp",
+        "width": 520,
+        "height": 292,
+        "alt": "Triad Shores community screenshot 2"
+      }
+    },
+    {
+      "number": 8,
+      "name": "Coral Crown",
+      "description": "The Coral Crown spawn render shows wooded peninsulas, islands, community buildings and large stretches of ocean. Its coral-themed emblem uses the original teal banner.",
+      "logo": {
+        "src": "/assets/seasons/season-8/logo.webp",
+        "width": 720,
+        "height": 720,
+        "alt": "Original Coral Crown teal coral logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-8/spawn.webp",
+        "width": 1063,
+        "height": 715,
+        "alt": "Static top-down map of the Coral Crown spawn"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-8/spawn.webp",
+          "width": 1063,
+          "height": 715,
+          "alt": "Static top-down map of the Coral Crown spawn",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/spawn.webp",
+            "width": 520,
+            "height": 350,
+            "alt": "Static map of Coral Crown spawn"
+          },
+          "artwork": true
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/02.webp",
+          "width": 1087,
+          "height": 761,
+          "alt": "Coral Crown community screenshot 3",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/02.webp",
+            "width": 520,
+            "height": 364,
+            "alt": "Coral Crown community screenshot 3"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/03.webp",
+          "width": 793,
+          "height": 786,
+          "alt": "Coral Crown community screenshot 4",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/03.webp",
+            "width": 520,
+            "height": 515,
+            "alt": "Coral Crown community screenshot 4"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/04.webp",
+          "width": 1073,
+          "height": 929,
+          "alt": "Coral Crown community screenshot 5",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/04.webp",
+            "width": 520,
+            "height": 450,
+            "alt": "Coral Crown community screenshot 5"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/05.webp",
+          "width": 1004,
+          "height": 884,
+          "alt": "Coral Crown community screenshot 6",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/05.webp",
+            "width": 520,
+            "height": 458,
+            "alt": "Coral Crown community screenshot 6"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/06.webp",
+          "width": 748,
+          "height": 893,
+          "alt": "Coral Crown community screenshot 7",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/06.webp",
+            "width": 436,
+            "height": 520,
+            "alt": "Coral Crown community screenshot 7"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/07.webp",
+          "width": 819,
+          "height": 609,
+          "alt": "Coral Crown community screenshot 8",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/07.webp",
+            "width": 520,
+            "height": 387,
+            "alt": "Coral Crown community screenshot 8"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/08.webp",
+          "width": 721,
+          "height": 763,
+          "alt": "Coral Crown community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/08.webp",
+            "width": 491,
+            "height": 520,
+            "alt": "Coral Crown community screenshot 9"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/09.webp",
+          "width": 758,
+          "height": 832,
+          "alt": "Coral Crown community screenshot 10",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/09.webp",
+            "width": 474,
+            "height": 520,
+            "alt": "Coral Crown community screenshot 10"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/10.webp",
+          "width": 928,
+          "height": 910,
+          "alt": "Coral Crown community screenshot 11",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/10.webp",
+            "width": 520,
+            "height": 510,
+            "alt": "Coral Crown community screenshot 11"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/11.webp",
+          "width": 576,
+          "height": 912,
+          "alt": "Coral Crown community screenshot 12",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/11.webp",
+            "width": 328,
+            "height": 520,
+            "alt": "Coral Crown community screenshot 12"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/12.webp",
+          "width": 1197,
+          "height": 742,
+          "alt": "Coral Crown community screenshot 13",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/12.webp",
+            "width": 520,
+            "height": 322,
+            "alt": "Coral Crown community screenshot 13"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/13.webp",
+          "width": 1483,
+          "height": 791,
+          "alt": "Coral Crown community screenshot 14",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/13.webp",
+            "width": 520,
+            "height": 277,
+            "alt": "Coral Crown community screenshot 14"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/14.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Coral Crown community screenshot 15",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/14.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Coral Crown community screenshot 15"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/15.webp",
+          "width": 1800,
+          "height": 810,
+          "alt": "Coral Crown community screenshot 16",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/15.webp",
+            "width": 520,
+            "height": 234,
+            "alt": "Coral Crown community screenshot 16"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/16.webp",
+          "width": 1800,
+          "height": 810,
+          "alt": "Coral Crown community screenshot 17",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/16.webp",
+            "width": 520,
+            "height": 234,
+            "alt": "Coral Crown community screenshot 17"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/17.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 26",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/17.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 26"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/18.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 28",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/18.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 28"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/19.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 31",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/19.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 31"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/20.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 32",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/20.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 32"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/21.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 34",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/21.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 34"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/22.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 35",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/22.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 35"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/23.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 37",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/23.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 37"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/24.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 38",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/24.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 38"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/25.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 39",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/25.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 39"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/26.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 40",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/26.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 40"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/27.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 41",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/27.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 41"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/28.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 43",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/28.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 43"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/29.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 44",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/29.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 44"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/30.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 45",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/30.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 45"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/31.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 46",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/31.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 46"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-8/gallery/32.webp",
+          "width": 1800,
+          "height": 1355,
+          "alt": "Coral Crown community screenshot 47",
+          "thumb": {
+            "src": "/assets/seasons/season-8/thumbnails/32.webp",
+            "width": 520,
+            "height": 392,
+            "alt": "Coral Crown community screenshot 47"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [],
+      "coverThumb": {
+        "src": "/assets/seasons/season-8/thumbnails/spawn.webp",
+        "width": 520,
+        "height": 350,
+        "alt": "Static map of Coral Crown spawn"
+      }
+    },
+    {
+      "number": 9,
+      "name": "Sakura Shores",
+      "description": "Sakura Shores paired a cherry-blossom emblem with a world preserved in interactive Overworld, Nether and End viewers. The screenshots show blossom-lined paths, shops and community builds.",
+      "logo": {
+        "src": "/assets/seasons/season-9/logo.webp",
+        "width": 720,
+        "height": 698,
+        "alt": "Original Sakura Shores pink cherry blossom logo"
+      },
+      "cover": {
+        "src": "/assets/seasons/season-9/gallery/01.webp",
+        "width": 1800,
+        "height": 1013,
+        "alt": "Sakura Shores community screenshot 9"
+      },
+      "gallery": [
+        {
+          "src": "/assets/seasons/season-9/gallery/01.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 9",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/01.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 9"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/02.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 11",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/02.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 11"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/03.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 13",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/03.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 13"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/04.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 14",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/04.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 14"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/05.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 16",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/05.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 16"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/06.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 18",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/06.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 18"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/07.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 19",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/07.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 19"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/08.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 20",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/08.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 20"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/09.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 21",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/09.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 21"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/10.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 22",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/10.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 22"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/11.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 24",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/11.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 24"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/12.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 25",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/12.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 25"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/13.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 26",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/13.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 26"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/14.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 27",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/14.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 27"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/15.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Sakura Shores community screenshot 28",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/15.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 28"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/16.webp",
+          "width": 805,
+          "height": 544,
+          "alt": "Sakura Shores community screenshot 30",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/16.webp",
+            "width": 520,
+            "height": 351,
+            "alt": "Sakura Shores community screenshot 30"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/17.webp",
+          "width": 1684,
+          "height": 948,
+          "alt": "Sakura Shores community screenshot 31",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/17.webp",
+            "width": 520,
+            "height": 293,
+            "alt": "Sakura Shores community screenshot 31"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-9/gallery/18.webp",
+          "width": 789,
+          "height": 590,
+          "alt": "Sakura Shores community screenshot 32",
+          "thumb": {
+            "src": "/assets/seasons/season-9/thumbnails/18.webp",
+            "width": 520,
+            "height": 389,
+            "alt": "Sakura Shores community screenshot 32"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [
+        {
+          "name": "Overworld",
+          "url": "/season-9/",
+          "preview": {
+            "src": "/assets/season-9.webp",
+            "width": 256,
+            "height": 256,
+            "alt": "Top-down Sakura Shores Overworld map preview"
+          }
+        },
+        {
+          "name": "Nether",
+          "url": "/season-9/nether/"
+        },
+        {
+          "name": "The End",
+          "url": "/season-9/end/"
+        }
+      ],
+      "coverThumb": {
+        "src": "/assets/seasons/season-9/thumbnails/01.webp",
+        "width": 520,
+        "height": 293,
+        "alt": "Sakura Shores community screenshot 9"
+      }
+    },
+    {
+      "number": 10,
+      "name": "The Mighty Mesa Reborn",
+      "description": "The Mighty Mesa Reborn is Coastal Craft’s current Bedrock survival season. Its spawn harbor sits among mesa cliffs, with ships, community builds and paths leading into the surrounding terrain.",
+      "logo": {
+        "src": "/assets/season-10-logo.webp",
+        "width": 640,
+        "height": 617,
+        "alt": "Original Season 10 Coastal Craft emblem"
+      },
+      "cover": {
+        "src": "/assets/images/heroes/season-10-spawn.webp",
+        "width": 2362,
+        "height": 1314,
+        "alt": "Ships in the Season 10 harbor beneath mesa cliffs"
+      },
+      "gallery": [
+        {
+          "src": "/assets/images/heroes/season-10-spawn.webp",
+          "width": 2362,
+          "height": 1314,
+          "alt": "Ships in the Season 10 harbor beneath mesa cliffs",
+          "thumb": {
+            "src": "/assets/seasons/season-10/thumbnails/spawn.webp",
+            "width": 520,
+            "height": 289,
+            "alt": "Ships in the Season 10 harbor beneath mesa cliffs"
+          },
+          "artwork": false
+        },
+        {
+          "src": "/assets/seasons/season-10/gallery/02.webp",
+          "width": 1800,
+          "height": 1538,
+          "alt": "The Mighty Mesa Reborn community screenshot 2",
+          "thumb": {
+            "src": "/assets/seasons/season-10/thumbnails/02.webp",
+            "width": 520,
+            "height": 444,
+            "alt": "The Mighty Mesa Reborn community screenshot 2"
+          },
+          "artwork": false
+        }
+      ],
+      "maps": [
+        {
+          "name": "Overworld",
+          "url": "/season-10/",
+          "preview": {
+            "src": "/assets/season-10.webp",
+            "width": 256,
+            "height": 256,
+            "alt": "Season 10 Overworld map preview"
+          }
+        },
+        {
+          "name": "Nether",
+          "url": "/season-10/nether/"
+        }
+      ],
+      "resources": [
+        [
+          "Season 10 Player Guide",
+          "/resources/player-guide/"
+        ],
+        [
+          "SavageCraft resources",
+          "/resources/savagecraft/"
+        ],
+        [
+          "Membership requirements",
+          "/join/requirements/"
+        ],
+        [
+          "Apply to join",
+          "/join/application/"
+        ]
+      ]
+    }
+  ]
+}

@@ -150,3 +150,46 @@ p, .note { color: var(--muted); }
 .guide-hero-image figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
 .guide-chapters, .guide-related { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1.5rem; }
 .guide-chapters { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+
+.season-collection, .season-gallery { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.season-collection { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.season-entry { padding: 0; overflow: hidden; }
+.season-entry-current { grid-column: 1 / -1; border-color: var(--clay); }
+.season-entry-art, .season-profile-art { position: relative; margin: 0; background: var(--deep); }
+.season-entry-cover { width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; }
+.season-entry-current .season-entry-cover { aspect-ratio: 3 / 1; }
+.season-entry-logo, .season-profile-logo { position: absolute; bottom: .75rem; left: .75rem; width: clamp(3.5rem, 10vw, 8rem); height: auto; filter: drop-shadow(0 3px 8px #06131c); }
+.season-entry-no-cover { min-height: 8rem; }
+.season-entry-copy { padding: clamp(1rem, 3vw, 1.8rem); }
+.season-entry-copy h2, .season-profile h2 { font-size: clamp(1.6rem, 4vw, 2.45rem); }
+.season-profile h2, .season-profile .actions { margin-top: 1.4rem; }
+.season-profile-art { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 1.25rem; }
+.season-profile-cover { width: 100%; height: auto; max-height: 32rem; object-fit: contain; }
+.season-navigation { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1.4rem; }
+.season-tabs { display: flex; flex-wrap: wrap; gap: .5rem; }
+.season-subpage-logo { width: 3.75rem; height: auto; }
+.season-tabs a { padding: .45rem .75rem; border: 1px solid var(--line); border-radius: .35rem; text-decoration: none; }
+.season-tabs [aria-current] { background: var(--teal); border-color: var(--sand); }
+.season-gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); margin-block: 1rem; }
+.season-gallery img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: .4rem; background: var(--deep); }
+.season-gallery a:focus-visible img { outline: 2px solid var(--sand); outline-offset: 3px; }
+.dimension-cards li { display: flex; flex-direction: column; align-items: flex-start; }
+.dimension-cards img { object-fit: contain; }
+.dimension-cards li h2 { margin: 0 0 1rem; }
+.dimension-cards li img + h2 { margin-top: 1rem; }
+.dimension-cards li .button { margin-top: auto; }
+.gallery-dialog { width: min(96vw, 76rem); max-width: 96vw; max-height: 94dvh; padding: .65rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--foam); background: var(--deep); }
+.gallery-dialog::backdrop { background: #03090eea; }
+.gallery-dialog figure { margin: .6rem 0 0; }
+.gallery-dialog img { width: 100%; height: min(72dvh, 55rem); object-fit: contain; }
+.gallery-dialog figcaption { padding: .5rem; text-align: center; color: var(--muted); }
+.gallery-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .45rem; }
+.gallery-toolbar button { padding: .45rem .65rem; border: 1px solid var(--line); border-radius: .3rem; color: var(--foam); background: var(--surface); font: inherit; cursor: pointer; }
+.gallery-toolbar button:disabled { opacity: .55; cursor: default; }
+.gallery-toolbar button:hover:not(:disabled) { border-color: var(--sand); }
+@media (max-width: 40rem) {
+  .season-collection { grid-template-columns: 1fr; }
+  .season-entry-current .season-entry-cover { aspect-ratio: 16 / 9; }
+  .season-gallery:not(.dimension-cards) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-dialog img { height: 60dvh; }
+}

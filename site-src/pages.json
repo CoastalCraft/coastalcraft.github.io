@@ -15,8 +15,7 @@
     "description": "Coastal Craft began as Coastal Adventures, when Hybrinit recruited members through the old Minecraft forums.",
     "legacy": [
       "history"
-    ],
-    "body": "    <section class=\"wrap section\"><div class=\"actions\"><a class=\"button\" href=\"/season-1/\">Read the origin story</a><a class=\"button button-outline\" href=\"/worlds/archives/\">Browse all ten seasons</a></div></section>"
+    ]
   },
   {
     "path": "/community/staff/",
@@ -38,7 +37,7 @@
   {
     "path": "/worlds/",
     "title": "Worlds",
-    "description": "Explore the current world, find an interactive map, or revisit earlier seasons.",
+    "description": "Explore the current world or revisit earlier seasons.",
     "legacy": []
   },
   {
@@ -49,8 +48,7 @@
     "legacy": [
       "current-season",
       "season-profile"
-    ],
-    "body": "    <section class=\"wrap section\" id=\"worlds\" aria-labelledby=\"current-title\">\n      <article class=\"season-card\" id=\"current-season\">\n        <div class=\"season-art\">\n          <img class=\"season-map\" src=\"/assets/images/heroes/season-10-spawn.webp\" alt=\"Ships in the Season 10 Overworld spawn harbor, surrounded by mesa cliffs and community builds\" width=\"2362\" height=\"1314\" loading=\"lazy\">\n          <img class=\"season-logo\" src=\"/assets/season-10-logo.webp\" alt=\"Coastal Craft Season 10 emblem\" width=\"640\" height=\"617\" loading=\"lazy\">\n        </div>\n        <div class=\"season-copy\">\n          <p class=\"eyebrow status\">Current season · Season 10</p>\n          <h2 id=\"current-title\">Explore the Overworld and Nether</h2>\n          <p>Explore Coastal Craft’s current Bedrock world across its mesa Overworld and Nether. The interactive maps let you pan, zoom and find marked locations.</p>\n          <div class=\"actions\"><a class=\"button\" href=\"/season-10/\">Open Overworld map</a><a class=\"button button-outline\" href=\"/season-10/nether/\">Open Nether map</a></div>\n        </div>\n      </article>\n    </section>"
+    ]
   },
   {
     "path": "/worlds/archives/",
@@ -58,8 +56,7 @@
     "description": "Explore ten seasons of Coastal Craft, from Coastal Adventures to The Mighty Mesa Reborn.",
     "legacy": [
       "archives"
-    ],
-    "body": "    <section class=\"wrap section\" id=\"history\" aria-label=\"Season archives\">\n      <article class=\"season-card archive-feature\">\n        <img src=\"/assets/season-9.webp\" alt=\"Overhead view of the Sakura Shores world\" width=\"256\" height=\"256\" loading=\"lazy\">\n        <div class=\"season-copy\">\n          <p class=\"eyebrow\">Season 9 · From the archives</p>\n          <h3>Sakura Shores</h3>\n          <ul class=\"inline-links\">\n            <li><a href=\"/season-9/\">Overworld</a></li><li><a href=\"/season-9/nether/\">Nether</a></li>\n            <li><a href=\"/season-9/end/\">The End</a></li><li><a href=\"/season-9/markers.index.html\">Overworld markers</a></li>\n          </ul>\n        </div>\n      </article>\n      <div id=\"archives\">\n        <h3>Season archives</h3>\n        <ul class=\"archive-grid\">\n          <li><a href=\"/season-1/\"><strong>Season 1</strong><span>Origins</span></a></li>\n          <li><a href=\"/season-2/\"><strong>Season 2</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-3/\"><strong>Season 3</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-4/\"><strong>Season 4</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-5/\"><strong>Season 5</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-6/\"><strong>Season 6</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-7/\"><strong>Season 7</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-8/\"><strong>Season 8</strong><span>Archive page</span></a></li>\n          <li><a href=\"/season-9/\"><strong>Season 9</strong><span>Sakura Shores</span></a></li>\n          <li><a href=\"/worlds/current-season/\"><strong>Season 10</strong><span>The Mighty Mesa Reborn</span></a></li>\n        </ul>\n      </div>\n    </section>"
+    ]
   },
   {
     "path": "/worlds/maps/",
@@ -67,8 +64,7 @@
     "description": "Open an interactive map of the current or previous season.",
     "legacy": [
       "worlds"
-    ],
-    "body": "    <section class=\"wrap section\"><ul class=\"archive-grid\"><li><a href=\"/season-10/\">Season 10 Overworld</a></li><li><a href=\"/season-10/nether/\">Season 10 Nether</a></li><li><a href=\"/season-9/\">Season 9 Overworld</a></li><li><a href=\"/season-9/nether/\">Season 9 Nether</a></li><li><a href=\"/season-9/end/\">Season 9 End</a></li><li><a href=\"/season-9/markers.index.html\">Season 9 Overworld markers</a></li></ul></section>\n    <section class=\"wrap section map-help\" aria-labelledby=\"map-help-title\">\n      <div><h2 id=\"map-help-title\">Using the maps</h2></div>\n      <div class=\"faq\">\n        <details><summary>How do I use a world map?</summary><p>Drag to move around. Use the zoom controls or your mouse wheel to see more detail. On a touch screen, drag to pan and pinch to zoom.</p></details>\n        <details><summary>Are these maps live?</summary><p>Maps show snapshots of the realm. New builds and terrain changes appear when a fresh map export is published.</p></details>\n        <details><summary>Where are the other dimensions?</summary><p>Season 10 has an <a href=\"/season-10/nether/\">interactive Nether map</a>. Season 9 has <a href=\"/season-9/nether/\">Nether</a> and <a href=\"/season-9/end/\">End</a> maps.</p></details>\n      </div>\n    </section>"
+    ]
   },
   {
     "path": "/worlds/galleries/",

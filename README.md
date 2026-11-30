@@ -19,6 +19,10 @@ GitHub Pages publishes `master` from the repository root. The site uses static H
 - `assets/` holds the existing favicon and verified world map imagery plus the approved Season 10 emblem. The spawn WebP lives in `assets/images/heroes/` and its original PNG is under `assets/images/seasons/season-10/`.
 - Primary navigation covers Home, Community, Worlds, Resources, News and Join Us. Every primary destination and submenu has its own URL. Forthcoming content lives on clearly labeled standalone pages.
 
+## Season archive
+
+Edit `site-src/seasons.json` to maintain season metadata, branding, covers, gallery entries and viewer links. Set `current` to the active season number. Season routes and the primary Worlds links are generated from that data. Keep optimized images under `assets/seasons/` and leave the source archive and generated world maps in their existing locations.
+
 ## Development
 
 After editing page content or the shared layout, run `node scripts/build-site.mjs` and commit the generated HTML with its source edits. Serve this checkout over HTTP at the server root. Verify desktop and mobile navigation, keyboard controls, fragment destinations, image paths and links into the separate season repositories. Keep the homepage coordinate redirect, legacy map redirects and all seasonal map exports intact. See [map archives](docs/map-archives.md) for migration history and [project status](PROJECT_STATUS.md) for the Phase 1 handoff.

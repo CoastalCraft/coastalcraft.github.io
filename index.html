@@ -17,7 +17,7 @@
     if (/^#(?:rx=|rz=|[-\d]+,[-\d]+,)/.test(location.hash)) {
       location.replace('/season-9/' + location.search + location.hash);
     } else {
-      const routes = {"#about":"/community/","#history":"/community/history/","#staff":"/community/staff/","#guidelines":"/community/guidelines/","#current-season":"/worlds/current-season/","#season-profile":"/worlds/current-season/","#archives":"/worlds/archives/","#worlds":"/worlds/maps/","#galleries":"/worlds/galleries/","#resources":"/resources/","#player-guide":"/resources/player-guide/","#savagecraft":"/resources/savagecraft/","#realm-status":"/resources/realm-status/","#realm-activity":"/resources/realm-activity/","#news":"/news/","#announcements":"/news/announcements/","#events":"/news/events/","#realm-updates":"/news/realm-updates/","#addon-updates":"/news/addon-updates/","#join":"/join/","#requirements":"/join/requirements/","#application":"/join/application/","#application-faq":"/join/faq/"};
+      const routes = {"#about":"/community/","#history":"/community/history/","#staff":"/community/staff/","#guidelines":"/community/guidelines/","#archives":"/worlds/archives/","#worlds":"/worlds/maps/","#galleries":"/worlds/galleries/","#resources":"/resources/","#player-guide":"/resources/player-guide/","#savagecraft":"/resources/savagecraft/","#realm-status":"/resources/realm-status/","#realm-activity":"/resources/realm-activity/","#news":"/news/","#announcements":"/news/announcements/","#events":"/news/events/","#realm-updates":"/news/realm-updates/","#addon-updates":"/news/addon-updates/","#join":"/join/","#requirements":"/join/requirements/","#application":"/join/application/","#application-faq":"/join/faq/","#current-season":"/worlds/season-10/","#season-profile":"/worlds/season-10/"};
       if (Object.hasOwn(routes, location.hash)) location.replace(routes[location.hash] + location.search);
     }
   </script>
@@ -44,10 +44,8 @@
           <summary>Worlds</summary>
           <ul>
             <li><a href="/worlds/">Worlds overview</a></li>
-            <li><a href="/worlds/current-season/">Current Season</a></li>
+            <li><a href="/worlds/season-10/">Current Season</a></li>
             <li><a href="/worlds/archives/">Season Archives</a></li>
-            <li><a href="/worlds/maps/">Interactive Maps</a></li>
-            <li><a href="/worlds/galleries/">Screenshot Galleries</a></li>
           </ul>
         </details>
         <details class="nav-group">
@@ -91,7 +89,7 @@
         <p class="hero-line">A World Worth Exploring</p>
         <p class="hero-tagline">Build. Explore. Belong.</p>
         <div class="actions">
-          <a class="button" href="/worlds/">Explore Our Worlds <span aria-hidden="true">→</span></a>
+          <a class="button" href="/worlds/archives/">Explore Our Worlds <span aria-hidden="true">→</span></a>
           <a class="button button-outline" href="/join/">Join Coastal Craft <span aria-hidden="true">→</span></a>
         </div>
         <span class="hero-credit">Season 10 · Overworld spawn</span>
@@ -108,8 +106,8 @@
           <p class="eyebrow status">Current season · Season 10</p>
           <h2 id="current-title">The Mighty Mesa Reborn</h2>
           <p>Explore Coastal Craft’s current Bedrock world across its mesa Overworld and Nether. The interactive maps let you pan, zoom and find marked locations.</p>
-          <div class="actions"><a class="button" href="/season-10/">Open Overworld map</a><a class="button button-outline" href="/season-10/nether/">Open Nether map</a></div>
-          <p><a href="/worlds/current-season/">Season 10 profile</a></p>
+          <div class="actions"><a class="button" href="/worlds/season-10/maps/">Explore world maps</a></div>
+          <p><a href="/worlds/season-10/">Season 10 profile</a></p>
         </div>
       </article>
     </section>
@@ -131,7 +129,7 @@
         <h2>Member Resources</h2>
         <p>Find your bearings on a world map, look up a player resource, or see what’s happening around the realm.</p>
         <ul class="link-list">
-          <li><a href="/worlds/maps/">Interactive world maps</a></li>
+          <li><a href="/worlds/season-10/maps/">Interactive world maps</a></li>
           <li><a href="/resources/player-guide/">Player guide</a></li>
           <li><a href="/resources/savagecraft/">SavageCraft wiki</a></li>
           <li><a href="/resources/realm-activity/">Realm activity</a></li>
@@ -145,7 +143,7 @@
       <div><a class="brand" href="/"><img src="/assets/coastalcraft.svg" width="36" height="36" alt="">Coastal Craft</a><p>Established 2017 · Minecraft Bedrock community</p></div>
       <nav aria-label="Footer navigation">
         <a href="/community/">Community</a> <a href="/community/guidelines/">Rules &amp; guidelines</a>
-        <a href="/worlds/maps/">World maps</a> <a href="/resources/">Member resources</a>
+        <a href="/worlds/season-10/maps/">World maps</a> <a href="/resources/">Member resources</a>
         <a href="https://discord.gg/G47GmuJDwB">Realm Portal on Discord</a>
       </nav>
     </div>
