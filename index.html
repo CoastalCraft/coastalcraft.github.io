@@ -1,18 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CoastalCraft — A world worth exploring</title>
-  <meta name="description" content="Welcome to CoastalCraft. Explore The Mighty Mesa Reborn in Season 10, or revisit Sakura Shores with our Season 9 world maps.">
-  <meta name="theme-color" content="#174f42">
+  <title>Coastal Craft · A World Worth Exploring</title>
+  <meta name="description" content="The home of Coastal Craft, a Minecraft Bedrock community established in 2017. Explore ten seasons, find member resources, or learn how to join.">
+  <meta name="theme-color" content="#10262F">
   <link rel="icon" href="/assets/coastalcraft.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/home.css">
   <link rel="canonical" href="https://coastalcraft.github.io/">
-  <meta property="og:title" content="CoastalCraft — A world worth exploring">
-  <meta property="og:description" content="Explore Season 10: The Mighty Mesa Reborn, and revisit the worlds that came before.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://coastalcraft.github.io/">
+  <meta property="og:title" content="Coastal Craft · A World Worth Exploring">
   <meta property="og:image" content="https://coastalcraft.github.io/assets/season-10.webp">
   <script>
     // Preserve old Overworld marker and coordinate bookmarks.
@@ -20,62 +17,189 @@
       location.replace('/season-9/' + location.search + location.hash);
     }
   </script>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <nav class="wrap nav" aria-label="Main navigation">
-      <a class="brand" href="/" aria-label="CoastalCraft home"><span class="brand-mark" aria-hidden="true">cc</span>CoastalCraft</a>
-      <div class="nav-links"><a href="#worlds">World maps</a><a href="#about">Our realm</a><a class="button small" href="/season-10/">Explore Season 10 <span aria-hidden="true">↗</span></a></div>
-    </nav>
-  </header>
-  <main id="main">
-    <div class="wrap hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="dot" aria-hidden="true"></span>A new chapter · Season 10</div>
-        <h1>A world worth<br><span>exploring.</span></h1>
-        <p>Welcome to CoastalCraft. Find your way through our newest world, and revisit the places that made past seasons special.</p>
-        <div class="hero-actions"><a class="button" href="/season-10/">Explore the current map <span class="arrow" aria-hidden="true">↗</span></a><a class="button light" href="#worlds">Past seasons <span aria-hidden="true">↓</span></a></div>
-        <div class="hero-note">Minecraft Bedrock realm · CoastalCraft</div>
-      </div>
-      <div class="hero-art">
-        <a class="map-frame" href="/season-10/" aria-label="Explore The Mighty Mesa Reborn Season 10 map" style="display:block">
-          <img src="/assets/season-10.webp" alt="An overhead map of orange mesa cliffs, sandy terrain, and blue water in the Season 10 world" width="256" height="256" fetchpriority="high">
-          <div class="map-label"><div><small>The current world</small><strong>The Mighty<br>Mesa Reborn</strong></div><span aria-hidden="true" class="arrow">↗</span></div>
-        </a>
-        <div class="map-tag">Field notes / Season 10</div><div class="compass" aria-hidden="true">✧</div>
-      </div>
+    <div class="wrap header-inner">
+      <a class="brand" href="/"><img src="/assets/coastalcraft.svg" width="36" height="36" alt="">Coastal Craft</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-home" href="/" aria-current="page">Home</a>
+        <details class="nav-group">
+          <summary>Community</summary>
+          <ul><li><a href="#about">About Coastal Craft</a></li><li><a href="#history">Our History</a></li><li><a href="#staff">Meet the Staff</a></li><li><a href="#guidelines">Community Guidelines</a></li></ul>
+        </details>
+        <details class="nav-group">
+          <summary>Worlds</summary>
+          <ul><li><a href="#current-season">Current Season</a></li><li><a href="#archives">Season Archives</a></li><li><a href="#worlds">Interactive Maps</a></li><li><a href="#galleries">Screenshot Galleries</a></li></ul>
+        </details>
+        <details class="nav-group">
+          <summary>Resources</summary>
+          <ul><li><a href="#player-guide">Player Guide</a></li><li><a href="#savagecraft">SavageCraft Wiki</a></li><li><a href="#realm-status">Realm Status</a></li><li><a href="#realm-activity">Activity &amp; Leaderboards</a></li></ul>
+        </details>
+        <details class="nav-group">
+          <summary>News</summary>
+          <ul><li><a href="#announcements">Announcements</a></li><li><a href="#events">Community Events</a></li><li><a href="#realm-updates">Realm Updates</a></li><li><a href="#addon-updates">Addon Updates</a></li></ul>
+        </details>
+        <details class="nav-group nav-join">
+          <summary>Join Us</summary>
+          <ul><li><a href="#requirements">Membership Requirements</a></li><li><a href="#application">Application Form</a></li><li><a href="#application-faq">Application FAQ</a></li></ul>
+        </details>
+      </nav>
     </div>
-    <div class="ticker"><div class="wrap"><span><b aria-hidden="true">✦</b>New places to discover</span><span><b aria-hidden="true">✦</b>Old worlds to remember</span><span><b aria-hidden="true">✦</b>One CoastalCraft</span></div></div>
-    <section id="worlds" class="wrap" aria-labelledby="worlds-title">
-      <div class="section-head"><div><div class="eyebrow">The world collection</div><h2 id="worlds-title">Pick your next adventure.</h2></div><p>Open a map, follow the coastline, or find a familiar corner of a past season.</p></div>
-      <div class="worlds">
-        <article class="world">
-          <a class="world-image" href="/season-10/" style="display:block" aria-label="Open Season 10 map"><img src="/assets/season-10.webp" alt="Mesa terrain in the Season 10 map" width="256" height="256" loading="lazy"><span class="badge">Current season</span></a>
-          <div class="world-body"><span class="season">Season 10</span><div class="world-heading"><h3>The Mighty Mesa Reborn</h3><a class="round-arrow" href="/season-10/" aria-label="Explore Season 10">↗</a></div><p>A fresh world to explore. Find your way through the Overworld and Nether.</p><div class="world-links"><a href="/season-10/">Overworld ↗</a><span aria-hidden="true">·</span><a href="/season-10/nether/">Nether ↗</a></div></div>
-        </article>
-        <article class="world">
-          <a class="world-image" href="/season-9/" style="display:block" aria-label="Open Season 9 map"><img src="/assets/season-9.webp" alt="An overhead view of the Season 9 Sakura Shores world" width="256" height="256" loading="lazy"><span class="badge">From the archives</span></a>
-          <div class="world-body"><span class="season">Season 9</span><div class="world-heading"><h3>Sakura Shores</h3><a class="round-arrow" href="/season-9/" aria-label="Explore Season 9">↗</a></div><p>Revisit the world that came before, across all three dimensions.</p><div class="world-links"><a href="/season-9/">Overworld ↗</a><span aria-hidden="true">·</span><a href="/season-9/nether/">Nether ↗</a><span aria-hidden="true">·</span><a href="/season-9/end/">The End ↗</a></div></div>
-        </article>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Established 2017</p>
+        <h1 id="hero-title">Coastal Craft</h1>
+        <p class="hero-line">A World Worth Exploring</p>
+        <p class="hero-tagline">Build. Explore. Belong.</p>
+        <div class="actions">
+          <a class="button" href="#worlds">Explore Our Worlds <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#join">Join Coastal Craft <span aria-hidden="true">↓</span></a>
+        </div>
+        <span class="hero-credit">Season 10 · Overworld map</span>
       </div>
     </section>
-    <section class="wrap earlier-seasons" aria-labelledby="earlier-title"><div class="section-head"><div><div class="eyebrow">Seasons 1–8</div><h2 id="earlier-title">Earlier chapters.</h2></div><p>Start with our origin story, then revisit the older seasons as their maps join the collection.</p></div><div class="archive-grid"><a class="archive-link" href="/season-1/"><strong>Season 1 <span aria-hidden="true">↗</span></strong><span>Our beginning</span></a>
-<a class="archive-link" href="/season-2/"><strong>Season 2 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-3/"><strong>Season 3 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-4/"><strong>Season 4 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-5/"><strong>Season 5 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-6/"><strong>Season 6 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-7/"><strong>Season 7 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a>
-<a class="archive-link" href="/season-8/"><strong>Season 8 <span aria-hidden="true">↗</span></strong><span>Map coming soon</span></a></div></section>
-    <section id="about" class="about" aria-labelledby="about-title"><div class="wrap about-inner"><div><div class="eyebrow">This is CoastalCraft</div><h2 id="about-title">The seasons change.<br>The story continues.</h2></div><div><p>CoastalCraft is our Minecraft Bedrock realm. Every season brings another world, new places to explore, and more memories to carry forward.</p><p>This is our home for world maps: a place to find your way around the current season and look back at the worlds we have shared.</p></div></div></section>
-    <section class="wrap help" aria-labelledby="help-title"><div><div class="eyebrow">Before you explore</div><h2 id="help-title">Find your way.</h2><p>A few useful things to know about the CoastalCraft maps.</p></div><div class="faq">
-      <details><summary>How do I use a world map?</summary><p>Open a season, then drag to move around. Use the zoom controls or your mouse wheel to see more detail. On a touch screen, drag to pan and pinch to zoom.</p></details>
-      <details><summary>Are these maps live?</summary><p>These are rendered snapshots of the realm. New builds and terrain changes appear when a fresh map export is published.</p></details>
-      <details><summary>Where are the Nether and End maps?</summary><p>Season 9 has separate Overworld, Nether, and End maps, linked above. Season 10 has Overworld and Nether maps, linked above.</p></details>
-      <details><summary>Can I still see Season 9 markers?</summary><p>Yes. Open the <a href="/season-9/markers.index.html" style="text-decoration:underline">Season 9 Overworld marker map</a>, or use View Markers on its Nether and End pages.</p></details>
-    </div></section>
+
+    <section class="wrap section" id="worlds" aria-labelledby="current-title">
+      <article class="season-card" id="current-season">
+        <div class="season-art">
+          <img class="season-map" src="/assets/season-10.webp" alt="Mesa cliffs and waterways on the Season 10 Overworld map" width="256" height="256" loading="lazy">
+          <img class="season-logo" src="/assets/season-10-logo.webp" alt="Coastal Craft Season 10 emblem" width="640" height="617" loading="lazy">
+        </div>
+        <div class="season-copy">
+          <p class="eyebrow status">Current season · Season 10</p>
+          <h2 id="current-title">The Mighty Mesa Reborn</h2>
+          <p>Explore Coastal Craft’s current Bedrock world across its mesa Overworld and Nether. The interactive maps let you pan, zoom and find marked locations.</p>
+          <div class="actions"><a class="button" href="/season-10/">Open Overworld map</a><a class="button button-outline" href="/season-10/nether/">Open Nether map</a></div>
+          <p><a href="#season-profile">Season 10 profile</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section paired" aria-label="Community and member resources">
+      <article class="card audience" id="about">
+        <p class="eyebrow">Community</p>
+        <h2>Discover Coastal Craft</h2>
+        <p>We’re a Minecraft Bedrock community that builds and explores together across multiplayer realm seasons.</p>
+        <ul class="link-list">
+          <li><a href="#history">Our worlds and history</a></li>
+          <li><a href="#savagecraft">What makes us unique</a></li>
+          <li><a href="#requirements">Membership requirements</a></li>
+          <li><a href="#application">Apply to join</a></li>
+        </ul>
+      </article>
+      <article class="card audience" id="resources">
+        <p class="eyebrow">Resources</p>
+        <h2>Member Resources</h2>
+        <p>Find your bearings on a world map, look up a player resource, or see what’s happening around the realm.</p>
+        <ul class="link-list">
+          <li><a href="#worlds">Interactive world maps</a></li>
+          <li><a href="#player-guide">Player guide</a></li>
+          <li><a href="#savagecraft">SavageCraft wiki</a></li>
+          <li><a href="#realm-activity">Realm activity</a></li>
+          <li><a href="#news">News and events</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="news-band" id="news" aria-labelledby="news-title">
+      <div class="wrap section">
+        <div class="section-heading"><h2 id="news-title">News &amp; community highlights</h2><p>There are currently no published posts in this section.</p></div>
+        <ul class="topic-list">
+          <li id="announcements">Announcements</li>
+          <li>Featured community builds</li>
+          <li id="events">Community events</li>
+          <li id="realm-updates">Realm updates</li>
+          <li id="addon-updates">Addon updates</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="history" aria-labelledby="history-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Since 2017</p><h2 id="history-title">Ten seasons of Coastal Craft</h2></div>
+        <p>Coastal Craft began as Coastal Adventures, when Hybrinit recruited members through the old Minecraft forums. Revisit the original story and explore the worlds that followed.</p>
+      </div>
+      <article class="season-card archive-feature">
+        <img src="/assets/season-9.webp" alt="Overhead view of the Sakura Shores world" width="256" height="256" loading="lazy">
+        <div class="season-copy">
+          <p class="eyebrow">Season 9 · From the archives</p>
+          <h3>Sakura Shores</h3>
+          <ul class="inline-links">
+            <li><a href="/season-9/">Overworld</a></li><li><a href="/season-9/nether/">Nether</a></li>
+            <li><a href="/season-9/end/">The End</a></li><li><a href="/season-9/markers.index.html">Overworld markers</a></li>
+          </ul>
+        </div>
+      </article>
+      <div id="archives">
+        <h3>Season archives</h3>
+        <ul class="archive-grid">
+          <li><a href="/season-1/"><strong>Season 1</strong><span>Origins</span></a></li>
+          <li><a href="/season-2/"><strong>Season 2</strong><span>Archive page</span></a></li>
+          <li><a href="/season-3/"><strong>Season 3</strong><span>Archive page</span></a></li>
+          <li><a href="/season-4/"><strong>Season 4</strong><span>Archive page</span></a></li>
+          <li><a href="/season-5/"><strong>Season 5</strong><span>Archive page</span></a></li>
+          <li><a href="/season-6/"><strong>Season 6</strong><span>Archive page</span></a></li>
+          <li><a href="/season-7/"><strong>Season 7</strong><span>Archive page</span></a></li>
+          <li><a href="/season-8/"><strong>Season 8</strong><span>Archive page</span></a></li>
+          <li><a href="/season-9/"><strong>Season 9</strong><span>Sakura Shores</span></a></li>
+          <li><a href="#current-season"><strong>Season 10</strong><span>The Mighty Mesa Reborn</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="directory-title">
+      <div class="section-heading"><h2 id="directory-title">Community directory</h2></div>
+      <div class="card-grid">
+        <article class="card" id="season-profile"><h3>Season 10 profile</h3><p>The full profile for The Mighty Mesa Reborn is forthcoming. <a href="/season-10/">Explore the current Overworld map</a>.</p></article>
+        <article class="card" id="staff"><h3>Meet the Staff</h3><p>The staff directory is forthcoming.</p></article>
+        <article class="card" id="guidelines"><h3>Community Guidelines</h3><p>The website rules and guidelines page is forthcoming.</p></article>
+        <article class="card" id="galleries"><h3>Screenshot Galleries</h3><p>Season galleries are forthcoming.</p></article>
+        <article class="card" id="player-guide"><h3>Player Guide</h3><p>The Season 10 player guide is forthcoming.</p></article>
+        <article class="card" id="savagecraft"><h3>SavageCraft Wiki</h3><p>SavageCraft adds creatures, crops, gear and characters to the realm. The wiki is forthcoming on this site.</p></article>
+        <article class="card" id="realm-status"><h3>Realm Status</h3><p>Live realm status is forthcoming.</p></article>
+        <article class="card" id="realm-activity"><h3>Activity &amp; Leaderboards</h3><p>Player activity and season leaderboards are forthcoming.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="join" aria-labelledby="join-title">
+      <div class="join-panel">
+        <div>
+          <h2 id="join-title">Join Coastal Craft</h2>
+          <h3 id="application">Apply to join</h3>
+          <p>Open the Minecraft Realm Portal on Discord and follow the instructions in the Coastal Craft channel.</p>
+          <a class="button" href="https://discord.gg/G47GmuJDwB">Open Minecraft Realm Portal <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <h3 id="requirements">Membership Requirements</h3>
+          <p>Coastal Craft plays on Minecraft Bedrock Edition. See the portal for the current application instructions.</p>
+          <h3 id="application-faq">Application FAQ</h3>
+          <p>The application FAQ is forthcoming.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section map-help" aria-labelledby="map-help-title">
+      <div><h2 id="map-help-title">Using the maps</h2></div>
+      <div class="faq">
+        <details><summary>How do I use a world map?</summary><p>Drag to move around. Use the zoom controls or your mouse wheel to see more detail. On a touch screen, drag to pan and pinch to zoom.</p></details>
+        <details><summary>Are these maps live?</summary><p>Maps show snapshots of the realm. New builds and terrain changes appear when a fresh map export is published.</p></details>
+        <details><summary>Where are the other dimensions?</summary><p>Season 10 has an <a href="/season-10/nether/">interactive Nether map</a>. Season 9 has <a href="/season-9/nether/">Nether</a> and <a href="/season-9/end/">End</a> maps.</p></details>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">cc</span>CoastalCraft</a><p>A world worth exploring. Not an official Minecraft website.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="/season-10/">Season 10 ↗</a><a href="/season-9/">Season 9 ↗</a><a href="#main">Back to top ↑</a></nav></div></footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="/"><img src="/assets/coastalcraft.svg" width="36" height="36" alt="">Coastal Craft</a><p>Established 2017 · Minecraft Bedrock community</p></div>
+      <nav aria-label="Footer navigation">
+        <a href="#about">Community</a><a href="#guidelines">Rules &amp; guidelines</a><a href="#worlds">World maps</a><a href="#resources">Member resources</a><a href="https://discord.gg/G47GmuJDwB">Realm Portal on Discord</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
