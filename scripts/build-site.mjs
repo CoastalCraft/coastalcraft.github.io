@@ -11,7 +11,7 @@ const anchor = (url, text, current = '') => `<a href="${url}"${url === current ?
 const brand = '<a class="brand" href="/"><img src="/assets/coastalcraft.svg" width="36" height="36" alt="">Coastal Craft</a>';
 
 function children(group) {
-  return pages.filter(page => page !== group && page.path.startsWith(group.path));
+  return pages.filter(page => page.path.startsWith(group.path) && /^[^/]+\/$/.test(page.path.slice(group.path.length)));
 }
 
 function navigation(current) {
@@ -45,16 +45,18 @@ const footer = `<footer class="site-footer">
     </div>
   </footer>`;
 
-function pageBody(page) {
+async function pageBody(page) {
   const group = groups.find(group => page.path.startsWith(group.path));
+  const parent = pages.find(candidate => candidate !== group && candidate !== page && page.path.startsWith(candidate.path));
+  const body = page.bodyFile ? (await readFile(new URL(page.bodyFile, source), 'utf8')).trimEnd() : page.body;
   const cards = page === group ? `<ul class="archive-grid page-links">${children(group).map(child => `<li>${anchor(child.path, child.title)}</li>`).join('')}</ul>` : '';
   return `    <div class="wrap section page-intro">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li>${anchor('/', 'Home')}</li>${group !== page ? `<li>${anchor(group.path, group.title)}</li>` : ''}<li aria-current="page">${escape(page.title)}</li></ol></nav>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li>${anchor('/', 'Home')}</li>${group !== page ? `<li>${anchor(group.path, group.title)}</li>` : ''}${parent ? `<li>${anchor(parent.path, parent.title)}</li>` : ''}<li aria-current="page">${escape(page.title)}</li></ol></nav>
       <h1>${escape(page.heading ?? page.title)}</h1>
       <p>${escape(page.description)}</p>
 ${cards ? "      " + cards : ""}
     </div>
-${page.body ?? ''}`;
+${body ?? ''}`;
 }
 
 for (const page of [{path:'/', title:'A World Worth Exploring', description:'The home of Coastal Craft, a Minecraft Bedrock community established in 2017. Explore ten seasons, find member resources, or learn how to join.'}, ...pages]) {
@@ -91,7 +93,7 @@ ${redirect ? "  " + redirect : ""}
   <a class="skip" href="#main">Skip to content</a>
   ${navigation(page.path)}
   <main id="main" tabindex="-1">
-${homepage ? home.trimEnd() : pageBody(page)}
+${homepage ? home.trimEnd() : await pageBody(page)}
   </main>
   ${footer}
 </body>

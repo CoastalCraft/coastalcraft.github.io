@@ -135,3 +135,18 @@ p, .note { color: var(--muted); }
   border-radius: var(--radius);
   background: var(--foam);
 }
+
+.guide-index a { padding: 1rem; }
+.guide-index { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.guide-copy { max-width: 52rem; }
+.guide-copy h2 { font-size: clamp(1.65rem, 4vw, 2.3rem); }
+.guide-copy h3 { font-size: clamp(1.2rem, 3vw, 1.5rem); }
+.guide-copy h2:not(:first-child), .guide-copy h3:not(:first-child) { margin-top: 1.7rem; }
+.guide-copy li + li { margin-top: .5rem; }
+.guide-copy .actions { margin-top: 1.25rem; }
+.guide-figure, .guide-hero-image { margin: 1.25rem 0; }
+.guide-figure img, .guide-hero-image img { height: auto; border-radius: var(--radius); }
+.guide-figure img { width: auto; max-height: 19rem; object-fit: contain; }
+.guide-hero-image figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+.guide-chapters, .guide-related { display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; margin-top: 1.5rem; }
+.guide-chapters { border-top: 1px solid var(--line); padding-top: 1.15rem; }

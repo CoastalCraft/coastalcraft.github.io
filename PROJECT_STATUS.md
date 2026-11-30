@@ -18,10 +18,18 @@ The homepage highlights the current season and links to separate Community, Worl
 
 Checked page fragments, local asset paths and image dimensions, all 14 seasonal routes against the sibling checkouts, legacy coordinate bookmark redirects and desktop/mobile navigation logic. A local Chromium preview passed at 1440 × 1000 and 390 × 844. Verified desktop dropdowns, mobile menu and section links, Escape focus recovery, visible hero and image assets, and no horizontal overflow.
 
+## Phase 2: Community content and Player Guide
+
+- Published the About Coastal Craft, Community Guidelines, Membership Requirements and Player Guide pages. The guide has 15 standalone chapters with chapter navigation and eight source illustrations. The official Coastal Craft Season 10 Players Guide in Google Docs supplied the policies and chapter content. The existing site and season history supplied public history, imagery and application links.
+- The guide gives conflicting consequences for duplication glitches. The public pages retain the prohibition and direct players to the Operators for the applicable consequence. Confirm the intended penalty and update the guide when resolved.
+- The public edition omits internal voting and staff investigation or backup procedures. The original guide is unsuitable for public download in its current form. The source contains no tables requiring migration. No general minimum age or guaranteed application or review timeline was established.
+- The historical screenshot archive directory is present at the expected local path. Review its contents and permissions in the gallery phase before publication.
+- Staff, screenshot galleries, the SavageCraft wiki, live realm status, player activity, news, and the application FAQ remain placeholders. The application embed and map exports stay outside this phase. Production deployment is verified against the published URLs after pushing.
+
 ## Future phases
 
 - Expand the season profiles, history and screenshot galleries.
-- Migrate the Season 10 player guide and approved Google Sites material.
-- Add the Google Sheets and Apps Script application system after its public workflow is verified.
+- Review approved Google Sites material for future migration.
+- Confirm the existing Apps Script embed shows its access-code field in a live browser.
 - Integrate the SavageCraft wiki, The Captain realm status, player activity and season leaderboards.
 - Develop the news, build highlights, events and realm and addon update publishing workflow.

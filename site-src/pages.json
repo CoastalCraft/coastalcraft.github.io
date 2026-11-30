@@ -2,10 +2,12 @@
   {
     "path": "/community/",
     "title": "Community",
-    "description": "Coastal Craft is a Minecraft Bedrock community that has built and explored together across multiplayer realm seasons since 2017.",
+    "description": "Coastal Craft is a Minecraft Bedrock survival community. Since 2017, we’ve shared worlds, worked on builds together and welcomed players who enjoy playing respectfully.",
     "legacy": [
       "about"
-    ]
+    ],
+    "bodyFile": "guide/about.html",
+    "heading": "About Coastal Craft"
   },
   {
     "path": "/community/history/",
@@ -27,10 +29,11 @@
   {
     "path": "/community/guidelines/",
     "title": "Community Guidelines",
-    "description": "The website rules and guidelines page is forthcoming.",
+    "description": "The rules every member agrees to follow in Season 10. The Player Guide explains the restrictions, exceptions and consequences in full.",
     "legacy": [
       "guidelines"
-    ]
+    ],
+    "bodyFile": "guide/guidelines.html"
   },
   {
     "path": "/worlds/",
@@ -86,10 +89,11 @@
   {
     "path": "/resources/player-guide/",
     "title": "Player Guide",
-    "description": "The Season 10 player guide is forthcoming.",
+    "description": "Read the official Season 10 guide to The Mighty Mesa Reborn, from your first spawn to Realm rules and shared projects.",
     "legacy": [
       "player-guide"
-    ]
+    ],
+    "bodyFile": "guide/index.html"
   },
   {
     "path": "/resources/savagecraft/",
@@ -172,11 +176,11 @@
   {
     "path": "/join/requirements/",
     "title": "Membership Requirements",
-    "description": "Coastal Craft plays on Minecraft Bedrock Edition. See the Realm Portal for current application instructions.",
+    "description": "What to expect before applying to Coastal Craft and after joining the Realm.",
     "legacy": [
       "requirements"
     ],
-    "body": "    <section class=\"wrap section\"><p><a href=\"/join/application/\">How to apply</a></p></section>"
+    "bodyFile": "guide/requirements.html"
   },
   {
     "path": "/join/application/",
@@ -195,5 +199,95 @@
       "application-faq"
     ],
     "body": "    <section class=\"wrap section\"><p><a href=\"/join/application/\">How to apply</a></p></section>"
+  },
+  {
+    "path": "/resources/player-guide/welcome/",
+    "title": "Welcome to Coastal Craft",
+    "description": "What members agree to and how Coastal Craft plays together.",
+    "bodyFile": "guide/welcome.html"
+  },
+  {
+    "path": "/resources/player-guide/joining/",
+    "title": "Applying to Coastal Craft",
+    "description": "How to apply and what to expect after approval.",
+    "bodyFile": "guide/joining.html"
+  },
+  {
+    "path": "/resources/player-guide/first-day/",
+    "title": "Your first day",
+    "description": "Spawning, starter supplies and finding a place to build.",
+    "bodyFile": "guide/first-day.html"
+  },
+  {
+    "path": "/resources/player-guide/realm-organization/",
+    "title": "Realm organization",
+    "description": "Crafters, Operators and where to get help.",
+    "bodyFile": "guide/realm-organization.html"
+  },
+  {
+    "path": "/resources/player-guide/spawn/",
+    "title": "Spawn and Spawn Village",
+    "description": "Starter builds, community builds and protected spawn space.",
+    "bodyFile": "guide/spawn.html"
+  },
+  {
+    "path": "/resources/player-guide/realm-rules/",
+    "title": "Realm rules",
+    "description": "Conduct, protected terrain and Coastal Coin.",
+    "bodyFile": "guide/realm-rules.html"
+  },
+  {
+    "path": "/resources/player-guide/shopping/",
+    "title": "Shopping District",
+    "description": "Shop plots, stock and shared shops.",
+    "bodyFile": "guide/shopping.html"
+  },
+  {
+    "path": "/resources/player-guide/nether/",
+    "title": "The Nether",
+    "description": "Hub coordinates, tunnels and portal rules.",
+    "bodyFile": "guide/nether.html"
+  },
+  {
+    "path": "/resources/player-guide/boss-fights/",
+    "title": "Boss fights",
+    "description": "Planning fights together and the rules for the Ender Dragon and Wither.",
+    "bodyFile": "guide/boss-fights.html"
+  },
+  {
+    "path": "/resources/player-guide/discord/",
+    "title": "Discord",
+    "description": "Discord participation, profiles, chat and voice.",
+    "bodyFile": "guide/discord.html"
+  },
+  {
+    "path": "/resources/player-guide/community-builds/",
+    "title": "Community builds and projects",
+    "description": "Theme Park contributions and shared builds.",
+    "bodyFile": "guide/community-builds.html"
+  },
+  {
+    "path": "/resources/player-guide/inactivity/",
+    "title": "Inactivity and player removal",
+    "description": "Absence reporting, monthly check-ins and removal.",
+    "bodyFile": "guide/inactivity.html"
+  },
+  {
+    "path": "/resources/player-guide/world-downloads/",
+    "title": "World downloads",
+    "description": "When players can request a copy of the Realm.",
+    "bodyFile": "guide/world-downloads.html"
+  },
+  {
+    "path": "/resources/player-guide/children/",
+    "title": "Children of adult players",
+    "description": "Permission, supervision and Discord exceptions.",
+    "bodyFile": "guide/children.html"
+  },
+  {
+    "path": "/resources/player-guide/privacy/",
+    "title": "Privacy and guide updates",
+    "description": "Sharing information safely and following updates to the guide.",
+    "bodyFile": "guide/privacy.html"
   }
 ]
