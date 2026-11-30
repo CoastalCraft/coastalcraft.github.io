@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "season": 4,
+  "items": [
+    {
+      "id": "s4-historical-01",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/01.webp",
+        "width": 1277,
+        "height": 654
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/01.webp",
+        "width": 520,
+        "height": 266
+      },
+      "alt": "Mesa Plateau community screenshot 1",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "408963924979b54ca754c92649ae91bb579e3503c772347f6ac16405e70ad9aa",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-02",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/02.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/02.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 2",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "efd8db4eceac4de5f44f2168a85d58b2fd88d1a3dc83c46b06307b5f1d1e083d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-03",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/03.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/03.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 3",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "6755c2fb6d50511fdb7c8f20e069060dc42f94c904c0916710af9493cab8bf43",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-04",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/04.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/04.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 4",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "ef25f8f830d31a1bc007ed40745da703927a6a9107c2ccfe6790856b7c61f0ec",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-05",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/05.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/05.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 5",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f90ae3fe37ea24fa9ba4d8a774c13f2e017fdac74bd39f869d9c14c3a1289b1c",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-06",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/06.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/06.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 6",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "3c6c3b2239e00f5733c88b459e34f60147c3a1e238da4cf0cc9f285febc3f85d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-07",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/07.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/07.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 7",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "afc90ff6c6a05643600c558f6a0ca47c7bb7de7ffa953d65dee7c4fcefe9904b",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-08",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/08.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/08.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 8",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "3010c63914ea7cdd3cd63235c08e91277ea2b79146f2e65a2e8f03af29faee8f",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-09",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/09.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/09.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 9",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "e266e1d3b5ac928bc1182193a5a69003b673e41e7da3f875d1fc86d64d91eae6",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-10",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/10.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/10.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 10",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "3279220e8a6177926608339df08a37941dacfd2d8fccc1ebe3a64b8692ce8720",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-11",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/11.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/11.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 11",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "d6fa65ab4fcf89de13d985da333c60a7fa7a11f19af565b20d0a4920c01e0781",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-12",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/12.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/12.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 12",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c7cb0aad3226c95f9e466d96f928d1f323b561e7e7c1730da932afd1b01546c8",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-13",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/13.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/13.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 13",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "38f858e24f2d5f0dae36e4a339f7bef7b315e92dadcb57f7e569fdd8afde36c5",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-14",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/14.webp",
+        "width": 520,
+        "height": 470
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/14.webp",
+        "width": 520,
+        "height": 470
+      },
+      "alt": "Mesa Plateau community screenshot 14",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "e6100905d8f4fa4a4aa9e1ee603ce329c35cf7018ca715ac1854df0f5439ea14",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-15",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/15.webp",
+        "width": 1548,
+        "height": 875
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/15.webp",
+        "width": 520,
+        "height": 294
+      },
+      "alt": "Mesa Plateau community screenshot 15",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "b6859640072c24063fe58f956c3a8376c1421565d21d751a2ca83c65352630ab",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s4-historical-16",
+      "season": 4,
+      "image": {
+        "path": "/assets/seasons/season-4/gallery/16.webp",
+        "width": 1543,
+        "height": 878
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-4/thumbnails/16.webp",
+        "width": 520,
+        "height": 296
+      },
+      "alt": "Mesa Plateau community screenshot 16",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "103fc0321fe524177e779b610e4e37833c27c6d9a878eedc9518d2ad81c79221",
+        "basis": "original"
+      }
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const link = (url, label) => `<a href="${url}">${escape(label)}</a>`;
 const url = season => `/worlds/season-${season.number}/`;
-const caption = item => item.artwork ? 'Historical artwork' : 'Community screenshot';
 
 function image(asset, cssClass = '', lazy = true) {
   return `<img${cssClass ? ` class="${cssClass}"` : ''} src="${asset.src}" alt="${escape(asset.alt)}" width="${asset.width}" height="${asset.height}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
@@ -29,7 +28,7 @@ function seasonNav(season, current) {
   const tabs = [
     [path, 'Overview'],
     season.maps.length && [path+'maps/', 'World Maps'],
-    season.gallery.length && [path+'gallery/', 'Screenshot Gallery'],
+    season.hasGallery && [path+'gallery/', 'Screenshot Gallery'],
   ].filter(Boolean);
   return `<div class="season-navigation">
         ${current !== path && season.logo ? image(season.logo, 'season-subpage-logo', false) : ''}
@@ -56,8 +55,10 @@ function collection(seasons, current) {
   }).join('\n')}</ul>`;
 }
 
-function galleryGrid(items, interactive) {
-  return `<ul class="season-gallery"${interactive ? ' data-gallery' : ''}>${items.map(item => `<li><a href="${item.src}"${interactive ? ` data-gallery-image data-caption="${escape(item.alt)}"` : ''}>${image({...item.thumb, alt:item.alt})}</a><p class="note">${escape(item.label ?? caption(item))}</p></li>`).join('')}</ul>`;
+function galleryGrid(season, preview = false) {
+  return `<ul class="season-gallery" data-gallery-season="${season.number}"${preview ? ' data-gallery-preview' : ''} aria-busy="true"></ul>
+      <p class="note" data-gallery-status role="status" hidden>Loading gallery images…</p>
+      <noscript><p class="note">Enable JavaScript to browse the gallery.</p></noscript>`;
 }
 
 function archiveNav(season, seasons) {
@@ -81,8 +82,8 @@ function overview(season, seasons, current) {
       ${season.number === 8 ? '<p class="note">Cover: static Coral Crown spawn map.</p>' : ''}
       ${season.maps.length ? `<div class="actions"><a class="button" href="${path}maps/">Explore world maps</a></div>` : ''}
       ${season.resources ? actions(season.resources,'Season resources') : ''}
-      ${season.gallery.length ? `<h2>From the gallery</h2>
-      ${galleryGrid(season.gallery.slice(0,3),false)}
+      ${season.hasGallery ? `<h2>From the gallery</h2>
+      ${galleryGrid(season,true)}
       <a class="button button-outline" href="${path}gallery/">View the season gallery</a>` : ''}
       ${archiveNav(season,seasons)}
     </section>`;
@@ -101,10 +102,12 @@ function mapsPage(season) {
     </section>`;
 }
 
-function galleryPage(season) {
+function galleryPage(season, submissionsLive) {
+  const instructions = 'Coastal Craft members can submit screenshots through The Captain’s <code>/gallery upload</code> command or the submission button in the Discord photo forum.';
   return `    <section class="wrap section season-profile" aria-label="Season gallery">
       ${seasonNav(season,url(season)+'gallery/')}
-      ${galleryGrid(season.gallery,true)}
+      <p>${submissionsLive ? instructions : 'Screenshot submissions are planned. Once The Captain’s gallery integration is live, Coastal Craft members will be able to use <code>/gallery upload</code> or the submission button in the Discord photo forum.'}</p>
+      ${galleryGrid(season)}
       <dialog class="gallery-dialog" aria-label="Full-size season image">
         <div class="gallery-toolbar">
           <button type="button" data-previous>Previous</button>
@@ -125,11 +128,11 @@ export function seasonPages(data) {
     const common = {parent:'/worlds/archives/', socialImage:season.cover?.src};
     return [
       {...common,path,title,heading:season.name,description:season.description,currentSeason:season.number === data.current,hiddenFromNavigation:season.number !== data.current,
-        legacy:season.number===data.current?['current-season','season-profile']:undefined,body:overview(season,seasons,data.current)},
+        legacy:season.number===data.current?['current-season','season-profile']:undefined,script:season.hasGallery?'/assets/gallery.js':undefined,body:overview(season,seasons,data.current)},
       ...(season.maps.length ? [{...common,parent:path,path:path+'maps/',title:'World Maps',heading:`${season.name} World Maps`,
         description:'Explore the available interactive dimensions for this season.',hiddenFromNavigation:true,body:mapsPage(season)}] : []),
-      ...(season.gallery.length ? [{...common,parent:path,path:path+'gallery/',title:'Screenshot Gallery',heading:`${season.name} Gallery`,
-        description:'Explore images preserved from this season.',hiddenFromNavigation:true,script:'/assets/gallery.js',body:galleryPage(season)}] : [])
+      ...(season.hasGallery ? [{...common,parent:path,path:path+'gallery/',title:'Screenshot Gallery',heading:`${season.name} Gallery`,
+        description:'Explore images preserved from this season.',hiddenFromNavigation:true,script:'/assets/gallery.js',body:galleryPage(season,data.gallerySubmissionsLive)}] : [])
     ];
   });
 }
@@ -148,7 +151,7 @@ export function updateWorldPages(pages, data) {
   for(const [path,type,label] of [['/worlds/maps/','maps','World Maps'],['/worlds/galleries/','gallery','Screenshot Gallery']]) {
     const page = by(path);
     Object.assign(page,{hiddenFromNavigation:true,description:`${label} content is organized by season. Choose a season below.`,
-      body:`    <section class="wrap section"><ul class="archive-grid">${seasons.filter(s=>s[type].length).map(s=>`<li>${link(url(s)+type+'/',`Season ${s.number}: ${s.name}`)}</li>`).join('')}</ul></section>`});
+      body:`    <section class="wrap section"><ul class="archive-grid">${seasons.filter(season => type === 'maps' ? season.maps.length : season.hasGallery).map(s=>`<li>${link(url(s)+type+'/',`Season ${s.number}: ${s.name}`)}</li>`).join('')}</ul></section>`});
   }
   const history = by('/community/history/');
   history.description='Coastal Craft began as Coastal Adventures. Hybrinit recruited members through the old Minecraft forums in 2017.';

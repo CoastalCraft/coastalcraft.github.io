@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "season": 6,
+  "items": [
+    {
+      "id": "s6-historical-01",
+      "season": 6,
+      "image": {
+        "path": "/assets/seasons/season-6/gallery/01.webp",
+        "width": 1440,
+        "height": 829
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-6/thumbnails/01.webp",
+        "width": 520,
+        "height": 299
+      },
+      "alt": "Original Savanna Isles title artwork over a savanna coast",
+      "postedOn": "2023-01-29",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "artwork",
+      "hash": {
+        "sha256": "5f850a00d17328be38e8e7a5f52da43b8f589b146d40b3adb561907b4fa04fef",
+        "basis": "original"
+      }
+    }
+  ]
+}

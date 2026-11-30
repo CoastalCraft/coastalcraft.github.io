@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "season": 5,
+  "items": [
+    {
+      "id": "s5-historical-01",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/01.webp",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/01.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Distant Lands community screenshot 1",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "2e8b890e1539bb6bb9ca1b6a1f0b5916dbbfebbb2e68ed876dae172d5ab7f5d4",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-02",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/02.webp",
+        "width": 1231,
+        "height": 820
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/02.webp",
+        "width": 520,
+        "height": 346
+      },
+      "alt": "Distant Lands community screenshot 2",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "16254b4b00dbdbaa68ff440a4c42bdfb6f59fef48e91e313e8cd6c1864f7b242",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-03",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/03.webp",
+        "width": 1477,
+        "height": 848
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/03.webp",
+        "width": 520,
+        "height": 299
+      },
+      "alt": "Distant Lands community screenshot 3",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "29f77daa5464dd50c9ce407c9ab4f7e553cb2f61590e0adbe3b75f3f22d5d372",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-04",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/04.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/04.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Distant Lands community screenshot 4",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f855f21b7c73c7a9fb83bb4e69bb1a7082628e9de83ea992be321c185395023f",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-05",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/05.webp",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/05.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Distant Lands community screenshot 5",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "839514b3fe786f8e12314a3d283e76bd7605323dcca757de73bae36c5623c08a",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-06",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/06.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/06.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Distant Lands community screenshot 6",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "8022a3cb860b629a346db6e44cd008ef7dfc883ab199161d1a18c10c49507e96",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-07",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/07.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/07.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Distant Lands community screenshot 7",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "e7ea2ad65aeab5777a3ab2c3082f9a023977de36382b1d2a1e699510f6e982c0",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-08",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/08.webp",
+        "width": 1800,
+        "height": 876
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/08.webp",
+        "width": 520,
+        "height": 253
+      },
+      "alt": "Distant Lands community screenshot 8",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c06bc5a578c5c3931100e4028d246e4bd412d4abe36b6c5572610d638c39467a",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s5-historical-09",
+      "season": 5,
+      "image": {
+        "path": "/assets/seasons/season-5/gallery/09.webp",
+        "width": 1366,
+        "height": 745
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-5/thumbnails/09.webp",
+        "width": 520,
+        "height": 284
+      },
+      "alt": "Distant Lands community screenshot 9",
+      "postedOn": "2023-01-31",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "5e076f0e9fb8101661f21a9b5c4a4f9a895f66f8a69843a60686e4c04f0be8d1",
+        "basis": "original"
+      }
+    }
+  ]
+}

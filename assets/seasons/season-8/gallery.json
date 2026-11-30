@@ -1,0 +1,741 @@
+{
+  "version": 1,
+  "season": 8,
+  "items": [
+    {
+      "id": "s8-historical-01",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/spawn.webp",
+        "width": 1063,
+        "height": 715
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/spawn.webp",
+        "width": 520,
+        "height": 350
+      },
+      "alt": "Static top-down map of the Coral Crown spawn",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "artwork",
+      "hash": {
+        "sha256": "9222bf5b93753ff92e326c46ab1067b7dfa196e27ce01a6533d4a7fd932e0101",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-02",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/02.webp",
+        "width": 1087,
+        "height": 761
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/02.webp",
+        "width": 520,
+        "height": 364
+      },
+      "alt": "Coral Crown community screenshot 3",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "13c022452e846b6690c5f0777372718fe80256b0d236f4d8831642267a6d51a4",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-03",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/03.webp",
+        "width": 793,
+        "height": 786
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/03.webp",
+        "width": 520,
+        "height": 515
+      },
+      "alt": "Coral Crown community screenshot 4",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "0e25a1b9b0c82048fb76e23e23d85b98ca94117ea2cdda833de7de8ea5a8c543",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-04",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/04.webp",
+        "width": 1073,
+        "height": 929
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/04.webp",
+        "width": 520,
+        "height": 450
+      },
+      "alt": "Coral Crown community screenshot 5",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "5d909c99fbd5be7e41973e8650407ff4eee8fb924b847b0097581a30bc876815",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-05",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/05.webp",
+        "width": 1004,
+        "height": 884
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/05.webp",
+        "width": 520,
+        "height": 458
+      },
+      "alt": "Coral Crown community screenshot 6",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "5562be87fdf4adc8ad5fbf5a46d7556d3417f648eea16f6cd161fe080d62c36d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-06",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/06.webp",
+        "width": 748,
+        "height": 893
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/06.webp",
+        "width": 436,
+        "height": 520
+      },
+      "alt": "Coral Crown community screenshot 7",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "af7851614cbadd3d93ed4ca0c8e8063fe028dd471e61337bf709f2d774337d46",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-07",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/07.webp",
+        "width": 819,
+        "height": 609
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/07.webp",
+        "width": 520,
+        "height": 387
+      },
+      "alt": "Coral Crown community screenshot 8",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "6bc2203a2f5a927623f1b0357536659f2072595bf1014da215396c1fe0aa67e6",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-08",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/08.webp",
+        "width": 721,
+        "height": 763
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/08.webp",
+        "width": 491,
+        "height": 520
+      },
+      "alt": "Coral Crown community screenshot 9",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "5758c4cf96cc7fb9f084501c126bca1cb65a5b550e413cca922472bf26d8894e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-09",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/09.webp",
+        "width": 758,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/09.webp",
+        "width": 474,
+        "height": 520
+      },
+      "alt": "Coral Crown community screenshot 10",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "d2e70ec45816b4071f468ba69a55fc9b0a85629f5c3a644cebf54b7d101d1378",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-10",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/10.webp",
+        "width": 928,
+        "height": 910
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/10.webp",
+        "width": 520,
+        "height": 510
+      },
+      "alt": "Coral Crown community screenshot 11",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "8220e6de4a11eac2b3c99681168b69cdd5d0dcc98eaef9581ba32f9a9da038fb",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-11",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/11.webp",
+        "width": 576,
+        "height": 912
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/11.webp",
+        "width": 328,
+        "height": 520
+      },
+      "alt": "Coral Crown community screenshot 12",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f39a5e5c85465b41880d5acc2886dacc971b5f10cf8cab5098b6acaf7b82d5a1",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-12",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/12.webp",
+        "width": 1197,
+        "height": 742
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/12.webp",
+        "width": 520,
+        "height": 322
+      },
+      "alt": "Coral Crown community screenshot 13",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "d497bdd7a80e211bd9e91285ec522298f71f6485135ab923e512fc6334843b97",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-13",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/13.webp",
+        "width": 1483,
+        "height": 791
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/13.webp",
+        "width": 520,
+        "height": 277
+      },
+      "alt": "Coral Crown community screenshot 14",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "726ff00edd512210463071231ee40ea46d053d67b07ba014281d13ecec6585e6",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-14",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/14.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/14.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Coral Crown community screenshot 15",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "fbe08867c1498801fece432db39eb37834d00fcfb956de9e49026737d0317d44",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-15",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/15.webp",
+        "width": 1800,
+        "height": 810
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/15.webp",
+        "width": 520,
+        "height": 234
+      },
+      "alt": "Coral Crown community screenshot 16",
+      "postedOn": "2023-07-09",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "04355321d587f7d942c9a3ff87e35df8145057fb8f818c15f28c8bb57bcd36c4",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-16",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/16.webp",
+        "width": 1800,
+        "height": 810
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/16.webp",
+        "width": 520,
+        "height": 234
+      },
+      "alt": "Coral Crown community screenshot 17",
+      "postedOn": "2023-07-09",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "ecee5dd5a059eca43794b22d010a2d810599a943f2a8d2886b4f97644e5e548b",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-17",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/17.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/17.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 26",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "108293b6f372a60ed0aef843f5ad762e4c012e76f17cebb93cdb66dfdce5f5dc",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-18",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/18.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/18.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 28",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "1b082c73b4c2733bd3c401c8d413eba84fe7b9ad18649523632c6b8acf966dfd",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-19",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/19.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/19.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 31",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c14f700199c19391a4550dfb2df7da862b82a4c169fac9158b8d99bfbe11c3bf",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-20",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/20.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/20.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 32",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "969639247ca0f4152825975b9a78db40f7e39b0d1fe0360bb52b2aab132ff8ac",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-21",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/21.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/21.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 34",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "6eec4c7d87b1f5b5a5d03b22ac85f6eec4ba99f1dd4569320a5229cdc8224e21",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-22",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/22.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/22.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 35",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "9ab23e84b0f3c8c5aba2f3bf1f6fbf4eefdcad51b2825f95962f6b3f9b750f0f",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-23",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/23.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/23.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 37",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "3badd8e75adddad7b58f238491cdbd27ac48450b26f3298b86512c7358c88dbd",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-24",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/24.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/24.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 38",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "d196d8ef4c167d8347f2468e5f8165dea4ac9b940220eb44c9ed1c329b09f138",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-25",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/25.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/25.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 39",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "fb62fc14905b2a9585fac3e47f0d78aae8b242ae6ad0a8c7616c72550ff670ac",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-26",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/26.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/26.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 40",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "85d808b21e15c6eebbd39514233c4cd491e646257f2156b2426e78f2af40a141",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-27",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/27.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/27.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 41",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c9936daef6428e374750a468ca3e9c038fa2a53119bb8aa94db5d98cbc0ab511",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-28",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/28.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/28.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 43",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "af0086a3b2fc3688191f0a9beef62d0a0c94ac52957eadac0a81937966c4ece9",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-29",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/29.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/29.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 44",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "03383471a8129805445272acf541b67cb3b950ac8df6f51c03abdcb42862d44b",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-30",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/30.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/30.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 45",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "6f7ed16b1cd2300a71ea4f444ea8c9449ad32250a49de55a7bca52cde63fbbf0",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-31",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/31.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/31.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 46",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f09076a9e2a423b186a96af3df912be264fc2ed0394ba3912b129935a477b52c",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s8-historical-32",
+      "season": 8,
+      "image": {
+        "path": "/assets/seasons/season-8/gallery/32.webp",
+        "width": 1800,
+        "height": 1355
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-8/thumbnails/32.webp",
+        "width": 520,
+        "height": 392
+      },
+      "alt": "Coral Crown community screenshot 47",
+      "postedOn": "2023-08-18",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "7864f8cf0ec9dea70020951b91437b833430b9a04ba22992ff5294e022780bf1",
+        "basis": "original"
+      }
+    }
+  ]
+}

@@ -14,6 +14,7 @@
   <meta property="og:image" content="https://coastalcraft.github.io/assets/seasons/season-6/gallery/01.webp">
 
   <script src="/assets/site.js" defer></script>
+  <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -92,7 +93,9 @@
 
 
       <h2>From the gallery</h2>
-      <ul class="season-gallery"><li><a href="/assets/seasons/season-6/gallery/01.webp"><img src="/assets/seasons/season-6/thumbnails/01.webp" alt="Original Savanna Isles title artwork over a savanna coast" width="520" height="299" loading="lazy" decoding="async"></a><p class="note">Historical artwork</p></li></ul>
+      <ul class="season-gallery" data-gallery-season="6" data-gallery-preview aria-busy="true"></ul>
+      <p class="note" data-gallery-status role="status" hidden>Loading gallery images…</p>
+      <noscript><p class="note">Enable JavaScript to browse the gallery.</p></noscript>
       <a class="button button-outline" href="/worlds/season-6/gallery/">View the season gallery</a>
       <nav class="guide-related" aria-label="Season archive navigation"><a href="/worlds/season-5/">Previous: Distant Lands</a><a href="/worlds/archives/">All seasons</a><a href="/worlds/season-7/">Next: Triad Shores</a></nav>
     </section>

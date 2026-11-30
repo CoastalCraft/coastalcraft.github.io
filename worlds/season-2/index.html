@@ -14,6 +14,7 @@
   <meta property="og:image" content="https://coastalcraft.github.io/assets/seasons/season-2/gallery/02.webp">
 
   <script src="/assets/site.js" defer></script>
+  <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -92,7 +93,9 @@
 
 
       <h2>From the gallery</h2>
-      <ul class="season-gallery"><li><a href="/assets/seasons/season-2/gallery/01.webp"><img src="/assets/seasons/season-2/thumbnails/01.webp" alt="Mighty Mesa community screenshot 1" width="520" height="240" loading="lazy" decoding="async"></a><p class="note">Community screenshot</p></li><li><a href="/assets/seasons/season-2/gallery/02.webp"><img src="/assets/seasons/season-2/thumbnails/02.webp" alt="Mighty Mesa community screenshot 2" width="520" height="240" loading="lazy" decoding="async"></a><p class="note">Community screenshot</p></li><li><a href="/assets/seasons/season-2/gallery/03.webp"><img src="/assets/seasons/season-2/thumbnails/03.webp" alt="Mighty Mesa community screenshot 5" width="520" height="240" loading="lazy" decoding="async"></a><p class="note">Community screenshot</p></li></ul>
+      <ul class="season-gallery" data-gallery-season="2" data-gallery-preview aria-busy="true"></ul>
+      <p class="note" data-gallery-status role="status" hidden>Loading gallery images…</p>
+      <noscript><p class="note">Enable JavaScript to browse the gallery.</p></noscript>
       <a class="button button-outline" href="/worlds/season-2/gallery/">View the season gallery</a>
       <nav class="guide-related" aria-label="Season archive navigation"><a href="/worlds/season-1/">Previous: Coastal Adventures</a><a href="/worlds/archives/">All seasons</a><a href="/worlds/season-3/">Next: Spawn Dome</a></nav>
     </section>

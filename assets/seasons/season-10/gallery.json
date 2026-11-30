@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "season": 10,
+  "items": [
+    {
+      "id": "s10-historical-01",
+      "season": 10,
+      "image": {
+        "path": "/assets/images/heroes/season-10-spawn.webp",
+        "width": 2362,
+        "height": 1314
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-10/thumbnails/spawn.webp",
+        "width": 520,
+        "height": 289
+      },
+      "alt": "Ships in the Season 10 harbor beneath mesa cliffs",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "2c16f5d19e02ffc6f737ffb5786460e986c9d14dbfd5f24d2b285cc13556d488",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s10-historical-02",
+      "season": 10,
+      "image": {
+        "path": "/assets/seasons/season-10/gallery/02.webp",
+        "width": 1800,
+        "height": 1538
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-10/thumbnails/02.webp",
+        "width": 520,
+        "height": 444
+      },
+      "alt": "The Mighty Mesa Reborn community screenshot 2",
+      "postedOn": "2026-11-04",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "d6dcefb929a5cf486414354c85fac0610f618b3b8be1fc846a2c2b8ad171b29b",
+        "basis": "original"
+      }
+    }
+  ]
+}

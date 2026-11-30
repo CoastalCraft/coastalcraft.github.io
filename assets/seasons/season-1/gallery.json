@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "season": 1,
+  "items": [
+    {
+      "id": "s1-historical-01",
+      "season": 1,
+      "image": {
+        "path": "/assets/seasons/season-1/gallery/01.webp",
+        "width": 1280,
+        "height": 719
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-1/thumbnails/01.webp",
+        "width": 520,
+        "height": 292
+      },
+      "alt": "Coastal Adventures community screenshot 1",
+      "postedOn": "2023-01-29",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "a0add20eacfa09fb6e215ffb099eb1134e939a3b173883dad566dcd60b4bc20e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s1-historical-02",
+      "season": 1,
+      "image": {
+        "path": "/assets/seasons/season-1/gallery/02.webp",
+        "width": 1280,
+        "height": 719
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-1/thumbnails/02.webp",
+        "width": 520,
+        "height": 292
+      },
+      "alt": "Coastal Adventures community screenshot 2",
+      "postedOn": "2023-01-29",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "decca3a370cf83253d72588cb2203f1d16f6ccd34b121a4f55a41ffc2372d579",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s1-historical-03",
+      "season": 1,
+      "image": {
+        "path": "/assets/seasons/season-1/gallery/03.webp",
+        "width": 1280,
+        "height": 719
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-1/thumbnails/03.webp",
+        "width": 520,
+        "height": 292
+      },
+      "alt": "Coastal Adventures community screenshot 3",
+      "postedOn": "2023-01-29",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "32ccfa93a378e385cb8d805236fa02747665e8069e249ce70b69261235634dc3",
+        "basis": "original"
+      }
+    }
+  ]
+}

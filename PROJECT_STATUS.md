@@ -53,8 +53,14 @@ All ten season profiles and ten season galleries are implemented. Season 9 has O
 ### Assets and verification
 
 - The galleries contain 101 screenshots and renderings plus three historical-artwork items. Newly optimized assets total approximately 24.0 MB. The public site uses WebP thumbnails and larger WebP views, except where an existing optimized image is reused. Original supplied attachments and the source inventory were preserved outside the public repository.
-- Season dates, logos, covers, map links, galleries and current status are maintained in `site-src/seasons.json`. Generate pages with `node scripts/build-site.mjs` as usual.
+- Season dates, logos, covers, map links and current status are maintained in `site-src/seasons.json`. Generate pages with `node scripts/build-site.mjs` as usual.
 - Local checks covered 29 routes, 208 gallery image paths, historical logo assignments, coordinate redirects, and desktop and mobile Chromium gallery controls. Check the deployed archive, season pages, legacy entry points and interactive viewers after push.
+
+## Phase 3.1: Gallery publishing foundation
+
+All ten season galleries and overview previews now read independently published version 1 JSON manifests. All 104 existing items retain their asset paths, accessibility text and relative historical order. The migration includes 101 verified original posting dates and file hashes. Published captions and contributor names remain limited to approved public text. New submissions appear before historical items. The Captain instructions are labeled as planned until the integration is deployed.
+
+The publishing contract is in `GALLERY_INTEGRATION.md`, with the machine-readable schema in `docs/gallery-manifest.schema.json`. Routine gallery updates use a manifest and optimized images. The bot and Realm Story workflows are outside this phase. Local Chromium checks passed at desktop and mobile widths, including manifest-only additions and removals, ordering, plain-text rendering, lazy thumbnails and lightbox controls.
 
 ## Future phases
 

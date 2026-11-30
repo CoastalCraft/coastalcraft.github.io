@@ -21,7 +21,7 @@ GitHub Pages publishes `master` from the repository root. The site uses static H
 
 ## Season archive
 
-Edit `site-src/seasons.json` to maintain season metadata, branding, covers, gallery entries and viewer links. Set `current` to the active season number. Season routes and the primary Worlds links are generated from that data. Keep optimized images under `assets/seasons/` and leave the source archive and generated world maps in their existing locations.
+Edit `site-src/seasons.json` to maintain season metadata, branding, covers and viewer links. Set `current` to the active season number. Season routes and the primary Worlds links are generated from that data. See [Gallery publishing](GALLERY_INTEGRATION.md) for the independent per-season manifests. Keep optimized images under `assets/seasons/` and leave the source archive and generated world maps in their existing locations.
 
 ## Development
 

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "season": 3,
+  "items": [
+    {
+      "id": "s3-historical-01",
+      "season": 3,
+      "image": {
+        "path": "/assets/seasons/season-3/gallery/01.webp",
+        "width": 1440,
+        "height": 688
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-3/thumbnails/01.webp",
+        "width": 520,
+        "height": 248
+      },
+      "alt": "Static world map from the Season 3 historical page",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "artwork",
+      "hash": {
+        "sha256": "7352cee709da395216397d5cff04337a24b0e47ba6fd01fe39a79c90688b28f5",
+        "basis": "original"
+      }
+    }
+  ]
+}

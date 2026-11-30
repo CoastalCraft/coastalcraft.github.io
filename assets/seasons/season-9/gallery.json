@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "season": 9,
+  "items": [
+    {
+      "id": "s9-historical-01",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/01.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/01.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 9",
+      "postedOn": "2023-12-13",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "4742e9170c164733bfca73ec371343e4a4dc425bed19e9396338cab209792cca",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-02",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/02.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/02.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 11",
+      "postedOn": "2023-12-13",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f9361566dec1e550029dfd7d0cd30b0d49eed1dfcbbb798c595faa913cae860d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-03",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/03.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/03.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 13",
+      "postedOn": "2024-01-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "837f6b1ded96296075bdfda879992873c25b1070555e1c0baa38e1818ab63b06",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-04",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/04.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/04.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 14",
+      "postedOn": "2024-01-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "90e4db9495a5cdc220e919c81e78749ef86af10b437b9d5a8bbee6c15da6fc8e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-05",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/05.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/05.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 16",
+      "postedOn": "2024-01-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "71e72aa902b6ac559e10e1cb716bc2a4d42dedb20741c7ea6eccb378ea4b961e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-06",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/06.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/06.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 18",
+      "postedOn": "2024-01-19",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "2788970ebf6ff32103b727f7a9ce76810442263107054fde372ccdcf86ba97ed",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-07",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/07.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/07.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 19",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c0f2249008966e5d09c79a06e4243ddae23280b602db8abfe8993d391063d66e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-08",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/08.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/08.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 20",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "8b9132cdbc3037008b8de5f4a8bd70c600dfb5d9ccfc7ee9d6d9c03a34a72b18",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-09",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/09.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/09.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 21",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "258df911f509978613f9ea5aace7cc6ab27efa0f6597a747eceb2c490c36b158",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-10",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/10.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/10.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 22",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "2969c18832836c978dd4d7bdffaf357daf8e649ab535ff4068f8984b7f25d9b0",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-11",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/11.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/11.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 24",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "844ec9d627fadaddd2788e1162c6e8bc1dbab332fbaaff76ab50181cf0d82896",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-12",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/12.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/12.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 25",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "73bfe360c8462aac21d92c2256c56c75d10a2dd4694ef1a7a9e73487a9d81fd7",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-13",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/13.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/13.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 26",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "b2e4d7d4c670527dc2918338e3783deefab9ff89253a2a3ca64ebd2d9bf01b45",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-14",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/14.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/14.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 27",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "efd92ceb83af7c7684adc7c8c61cd7615d3ee80bd0a2afcd1a8ee546919f74de",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-15",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/15.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/15.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 28",
+      "postedOn": "2024-02-05",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "b3db097db060940a97dee37653fa00afe1a9bf90787f3a8bf874ae436d91b7cb",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-16",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/16.webp",
+        "width": 805,
+        "height": 544
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/16.webp",
+        "width": 520,
+        "height": 351
+      },
+      "alt": "Sakura Shores community screenshot 30",
+      "postedOn": "2024-06-20",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "1c96927b8f58df2f5e45f3598009916732cf2e4a87bba8f825fcd440dd6c8ea6",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-17",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/17.webp",
+        "width": 1684,
+        "height": 948
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/17.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Sakura Shores community screenshot 31",
+      "postedOn": "2024-06-20",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "ec5c0cefdb0964c1c347660db0a35dd4a051e1390806d5b2ddb163f5c938758c",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s9-historical-18",
+      "season": 9,
+      "image": {
+        "path": "/assets/seasons/season-9/gallery/18.webp",
+        "width": 789,
+        "height": 590
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-9/thumbnails/18.webp",
+        "width": 520,
+        "height": 389
+      },
+      "alt": "Sakura Shores community screenshot 32",
+      "postedOn": "2024-06-20",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f5b4b08504d4b04509da0c25a267662bcb8744e5df7509f4e42ba509e2b0f2cd",
+        "basis": "original"
+      }
+    }
+  ]
+}

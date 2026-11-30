@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "season": 2,
+  "items": [
+    {
+      "id": "s2-historical-01",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/01.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/01.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 1",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "3605dac5d5519a99c09e9ef2e0ea754db997c4ab174283b9f8d3b84991f68916",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-02",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/02.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/02.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 2",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "9f2d07180187bc5cdac82a9f1c03e31182b2e3f213508416751a45cd19f2ff1e",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-03",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/03.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/03.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 5",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "0851216926bd6f616cfa30e53a2796a4522879c87139b3473b4485221149fb5d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-04",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/04.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/04.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 6",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "53bdc4ca11e94eb4f616404449d83fa5081003ae6afb896593b1d5d1b54cc4fe",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-05",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/05.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/05.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 7",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "4b4aaedea38d510c3646a214b2d93f26d2fff4986190c34103139c0d7ac3f9eb",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-06",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/06.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/06.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 9",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "09899030eb253821c0215f31ce32a5c58844ef899e4290bf94ac8b4e7d1a506c",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s2-historical-07",
+      "season": 2,
+      "image": {
+        "path": "/assets/seasons/season-2/gallery/07.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-2/thumbnails/07.webp",
+        "width": 520,
+        "height": 240
+      },
+      "alt": "Mighty Mesa community screenshot 10",
+      "postedOn": "2023-03-17",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "7f71ed53c64ea7f26532cbcffec8bc4b7d8241fc9a5ef27b8c74ac52c7453561",
+        "basis": "original"
+      }
+    }
+  ]
+}

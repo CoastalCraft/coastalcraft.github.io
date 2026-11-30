@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coastal Craft Gallery Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "season",
+    "items"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "season": {
+      "$ref": "#/$defs/season"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "$defs": {
+    "season": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "dimension": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "width": {
+          "$ref": "#/$defs/dimension"
+        },
+        "height": {
+          "$ref": "#/$defs/dimension"
+        }
+      }
+    },
+    "image": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/asset"
+        },
+        {
+          "properties": {
+            "path": {
+              "pattern": "^(?:/assets/seasons/season-[1-9][0-9]*/gallery/[a-z0-9][a-z0-9_-]*\\.(?:webp|png|jpe?g|avif|gif)|/assets/seasons/season-8/spawn\\.webp|/assets/images/heroes/season-10-spawn\\.webp)$"
+            }
+          }
+        }
+      ]
+    },
+    "thumbnail": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/asset"
+        },
+        {
+          "properties": {
+            "path": {
+              "pattern": "^/assets/seasons/season-[1-9][0-9]*/thumbnails/[a-z0-9][a-z0-9_-]*\\.(?:webp|png|jpe?g|avif|gif)$"
+            }
+          }
+        }
+      ]
+    },
+    "hash": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "basis"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "basis": {
+          "enum": [
+            "original",
+            "published"
+          ]
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "season",
+        "image",
+        "thumbnail",
+        "alt",
+        "publishedOn",
+        "sourceType",
+        "kind",
+        "hash"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$"
+        },
+        "season": {
+          "$ref": "#/$defs/season"
+        },
+        "image": {
+          "$ref": "#/$defs/image"
+        },
+        "thumbnail": {
+          "$ref": "#/$defs/thumbnail"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1200
+        },
+        "contributor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "postedOn": {
+          "$ref": "#/$defs/date"
+        },
+        "publishedOn": {
+          "$ref": "#/$defs/date"
+        },
+        "sourceType": {
+          "enum": [
+            "historical",
+            "player-submission",
+            "realm-story"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "screenshot",
+            "artwork"
+          ]
+        },
+        "hash": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    }
+  }
+}

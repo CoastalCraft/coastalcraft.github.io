@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "season": 7,
+  "items": [
+    {
+      "id": "s7-historical-01",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/01.webp",
+        "width": 1366,
+        "height": 768
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/01.webp",
+        "width": 520,
+        "height": 292
+      },
+      "alt": "Triad Shores community screenshot 2",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "ed02ec63bb2aab746e1b4151d608289e40a9efb5fbe6c51b022085b844e2e699",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-02",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/02.webp",
+        "width": 344,
+        "height": 463
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/02.webp",
+        "width": 344,
+        "height": 463
+      },
+      "alt": "Triad Shores community screenshot 3",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "4fb3f0b1e3e8cb10c4f9ba9b38e5495387b45b9e4b9a2958740f6aa95a2a4795",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-03",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/03.webp",
+        "width": 1800,
+        "height": 1005
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/03.webp",
+        "width": 520,
+        "height": 290
+      },
+      "alt": "Triad Shores community screenshot 4",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "929217b4dfe191b5b4f486dce7d5e5dbf39093daf30facd6c14481c75ddea3e9",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-04",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/04.webp",
+        "width": 1800,
+        "height": 1037
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/04.webp",
+        "width": 520,
+        "height": 299
+      },
+      "alt": "Triad Shores community screenshot 5",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "25e53f30819c2dadba978c97fbf89745bd022cd13ccbd726aa2b8af1045d9f98",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-05",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/05.webp",
+        "width": 1800,
+        "height": 1062
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/05.webp",
+        "width": 520,
+        "height": 307
+      },
+      "alt": "Triad Shores community screenshot 7",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "89e95eae3b8d5e19cd0dc6e8ec02541fbd7a9d63b41afb019a7f0f65aad8aecd",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-06",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/06.webp",
+        "width": 1800,
+        "height": 1163
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/06.webp",
+        "width": 520,
+        "height": 336
+      },
+      "alt": "Triad Shores community screenshot 8",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "0326d723d6eaab60b8726d5c1bbff12becfc0922adc0392529eb6631d317337d",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-07",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/07.webp",
+        "width": 901,
+        "height": 509
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/07.webp",
+        "width": 520,
+        "height": 294
+      },
+      "alt": "Triad Shores community screenshot 9",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "45b8ab250f51decf88702698b60b7ab861e546a93696136c20e857e534793781",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-08",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/08.webp",
+        "width": 677,
+        "height": 637
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/08.webp",
+        "width": 520,
+        "height": 489
+      },
+      "alt": "Triad Shores community screenshot 10",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "44b24df4e46895b6300a3cc842dbb404807f6b14e9fe17bc508dce827d503308",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-09",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/09.webp",
+        "width": 767,
+        "height": 621
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/09.webp",
+        "width": 520,
+        "height": 421
+      },
+      "alt": "Triad Shores community screenshot 11",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "76f2daf6c2edc6e5a8213495c4b6cc193f0baa66de880dbbdfde00beb86fc6fd",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-10",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/10.webp",
+        "width": 552,
+        "height": 538
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/10.webp",
+        "width": 520,
+        "height": 507
+      },
+      "alt": "Triad Shores community screenshot 12",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "f6b6b6c3a2f55dc66161c1e5563c24ad1eb6798e5582f6411f803d69e2e66176",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-11",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/11.webp",
+        "width": 658,
+        "height": 531
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/11.webp",
+        "width": 520,
+        "height": 420
+      },
+      "alt": "Triad Shores community screenshot 13",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "e9cbf811e535719a766379ef284b21c3c956559a6685931fc456767f461dbc90",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-12",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/12.webp",
+        "width": 851,
+        "height": 546
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/12.webp",
+        "width": 520,
+        "height": 334
+      },
+      "alt": "Triad Shores community screenshot 14",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "1d19fddc09f6fffb47167a125b99ec51ac2f39fc4f1f0e2c587a7227006a97a0",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-13",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/13.webp",
+        "width": 695,
+        "height": 640
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/13.webp",
+        "width": 520,
+        "height": 479
+      },
+      "alt": "Triad Shores community screenshot 15",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "2ba0a95a689eb25c702e55593b2e33e902c25e6237545835cf71228412ae9b84",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-14",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/14.webp",
+        "width": 925,
+        "height": 640
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/14.webp",
+        "width": 520,
+        "height": 360
+      },
+      "alt": "Triad Shores community screenshot 16",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "e8e27f5e7bf60d8347de8bc8e50b02dda234b48c4a9793b3d99ba831d88826d1",
+        "basis": "original"
+      }
+    },
+    {
+      "id": "s7-historical-15",
+      "season": 7,
+      "image": {
+        "path": "/assets/seasons/season-7/gallery/15.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "thumbnail": {
+        "path": "/assets/seasons/season-7/thumbnails/15.webp",
+        "width": 520,
+        "height": 293
+      },
+      "alt": "Triad Shores community screenshot 17",
+      "postedOn": "2023-01-30",
+      "publishedOn": "2026-11-30",
+      "sourceType": "historical",
+      "kind": "screenshot",
+      "hash": {
+        "sha256": "c4f45ebfe09513ff8ef56edfbebc4c9f5b5733c400036d1452e95f91f388e248",
+        "basis": "original"
+      }
+    }
+  ]
+}
