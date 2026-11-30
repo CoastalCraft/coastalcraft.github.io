@@ -1,21 +1,24 @@
-# CoastalCraft website
+# Coastal Craft website
 
-Public website: https://coastalcraft.github.io/
+Coastal Craft is a Minecraft Bedrock community established in 2017. This repository contains its community homepage and links to the independently published season archives and interactive maps.
 
-The homepage is index.html, styled by home.css, with images and the favicon in
-assets/. GitHub Pages publishes master from the repository root; .nojekyll skips
-Jekyll processing.
+GitHub Pages publishes `master` from the repository root. The site uses static HTML, CSS and a small JavaScript file. There is no build step. The `.nojekyll` file enables direct static publication.
 
-Each season has its own CoastalCraft/season-N repository and Pages address:
-https://coastalcraft.github.io/season-N/ (Seasons 1–10).
+## Local repositories
 
-Season 9's map assets now live in CoastalCraft/season-9, including its Overworld,
-Nether, End, and marker pages. This website retains tiny redirects for legacy
-map page URLs, preserving query strings and coordinate hashes. No map tiles or
-viewer libraries remain in the current website tree.
+- Working root: `C:\Users\beauj\Desktop\GITHUB Repositories\Coastal Craft Website`
+- Main site: `coastalcraft.github.io` inside that root
+- Seasonal archives and maps: sibling `season-1` through `season-10` checkouts
+- Read-only references: the old Desktop `coastalcraft.github.io` checkout and Documents `ChatGPT\Coastal Craft Website` checkout
 
-Seasons 2–8 currently have archive landing pages pending map rendering/export.
-World downloads remain in Google Drive. See docs/map-archives.md for the local
-checkout layout and migration notes.
+## Site structure
 
-The old Google Site is unchanged; its private content has not been imported.
+- `index.html` contains the shared header, footer and Phase 1 landing sections. Keep navigation and footer markup in one place while the homepage is the only community page.
+- `home.css` contains Coastal Hybrid tokens and reusable layout, banner, button, card, gallery, breadcrumb and status styles. Deep Ocean anchors the layout with Coastal Teal actions, Mesa Clay details, Sandstone headings and Sea Foam text.
+- `assets/site.js` enhances the native navigation disclosures with a mobile menu, Escape handling and anchor focus. Links remain accessible with JavaScript disabled.
+- `assets/` holds the existing favicon and verified world map imagery plus the approved Season 10 emblem. The spawn WebP lives in `assets/images/heroes/` and its original PNG is under `assets/images/seasons/season-10/`.
+- Primary navigation covers Home, Community, Worlds, Resources, News and Join Us. Forthcoming destinations use labeled homepage sections. Future pages should use the same visual classes and centralize header and footer markup when the second community page is introduced.
+
+## Development
+
+Serve this checkout over HTTP at the server root. Verify desktop and mobile navigation, keyboard controls, fragment destinations, image paths and links into the separate season repositories. Keep the homepage coordinate redirect, legacy map redirects and all seasonal map exports intact. See [map archives](docs/map-archives.md) for migration history and [project status](PROJECT_STATUS.md) for the Phase 1 handoff.
