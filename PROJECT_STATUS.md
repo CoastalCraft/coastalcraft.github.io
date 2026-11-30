@@ -12,7 +12,7 @@ The separately named Desktop legacy checkout was absent at its listed path. Prod
 
 ## Verification
 
-Checked page fragments, local asset paths and image dimensions, all 14 seasonal routes against the sibling checkouts, legacy coordinate bookmark redirects and desktop/mobile navigation logic. Browser rendering was unavailable because the preview environment denied browser and loopback access.
+Checked page fragments, local asset paths and image dimensions, all 14 seasonal routes against the sibling checkouts, legacy coordinate bookmark redirects and desktop/mobile navigation logic. A local Chromium preview passed at 1440 × 1000 and 390 × 844. Verified desktop dropdowns, mobile menu and section links, Escape focus recovery, visible hero and image assets, and no horizontal overflow.
 
 ## Future phases
 
