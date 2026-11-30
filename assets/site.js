@@ -39,16 +39,7 @@
   mobile.addEventListener('change', syncLayout);
 
   document.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (link && navigation.contains(link)) {
-      const fragment = link.getAttribute('href');
-      const target = fragment.startsWith('#') && document.getElementById(fragment.slice(1));
-      if (target) {
-        target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-      }
-      setMenu(false);
-    } else if (!navigation.contains(event.target) && !menu.contains(event.target)) {
+    if (!navigation.contains(event.target) && !menu.contains(event.target)) {
       if (!menu.hidden && navigation.contains(document.activeElement)) menu.focus();
       setMenu(false);
     }
