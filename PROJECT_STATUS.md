@@ -58,7 +58,7 @@ All ten season profiles and ten season galleries are implemented. Season 9 has O
 
 ## Phase 3.1: Gallery publishing foundation
 
-All ten season galleries and overview previews now read independently published version 1 JSON manifests. All 104 existing items retain their asset paths, accessibility text and relative historical order. The migration includes 101 verified original posting dates and file hashes. Published captions and contributor names remain limited to approved public text. New submissions appear before historical items. The Captain instructions are labeled as planned until the integration is deployed.
+All ten season galleries and overview previews now read independently published version 1 JSON manifests. All 104 existing items retain their asset paths, accessibility text and relative historical order. The migration includes 101 verified original posting dates and file hashes. Published captions and contributor names remain limited to approved public text. New submissions appear before historical items. The public gallery instructions now show The Captain upload command and the Discord photo forum submission button.
 
 The publishing contract is in `GALLERY_INTEGRATION.md`, with the machine-readable schema in `docs/gallery-manifest.schema.json`. Routine gallery updates use a manifest and optimized images. The bot and Realm Story workflows are outside this phase. Local Chromium checks passed at desktop and mobile widths, including manifest-only additions and removals, ordering, plain-text rendering, lazy thumbnails and lightbox controls.
 
