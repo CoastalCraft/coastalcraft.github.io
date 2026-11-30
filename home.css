@@ -125,3 +125,13 @@ p, .note { color: var(--muted); }
 .page-intro > p { max-width: 58ch; }
 .page-links { margin-top: 1.6rem; }
 .breadcrumbs ol { margin: 0 0 1.3rem; font-size: .9rem; color: var(--muted); }
+
+.application-links { margin-bottom: 1rem; }
+.application-frame {
+  display: block;
+  width: 100%;
+  height: max(48rem, 85vh);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--foam);
+}

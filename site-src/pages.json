@@ -181,11 +181,11 @@
   {
     "path": "/join/application/",
     "title": "Application Form",
-    "description": "Open the Minecraft Realm Portal on Discord and follow the instructions in the Coastal Craft channel.",
+    "description": "Run /applycoastal in Discord. Click Open application form to start with your Discord account already verified. To apply on this page, click Get Google Sites code in Discord and paste the private code into the form below.",
     "legacy": [
       "application"
     ],
-    "body": "    <section class=\"wrap section\"><a class=\"button\" href=\"https://discord.gg/G47GmuJDwB\">Open Minecraft Realm Portal</a></section>"
+    "body": "    <section class=\"wrap section application\" aria-label=\"Application form and links\">\n      <div class=\"actions application-links\">\n        <a class=\"button\" href=\"https://discord.gg/G47GmuJDwB\">Open Discord</a>\n        <a class=\"button button-outline\" href=\"https://script.google.com/macros/s/AKfycbwFPFDHdCN_wf811Gur7fV876RqdUTn13wOTJTiqRC1f5ty4kgk6cKMUmfaA2fv0AtLug/exec\" target=\"_blank\" rel=\"noopener\">Open form in a new tab</a>\n      </div>\n      <iframe class=\"application-frame\" title=\"Coastal Craft application\" src=\"https://script.google.com/macros/s/AKfycbwFPFDHdCN_wf811Gur7fV876RqdUTn13wOTJTiqRC1f5ty4kgk6cKMUmfaA2fv0AtLug/exec\"></iframe>\n    </section>"
   },
   {
     "path": "/join/faq/",
