@@ -70,6 +70,8 @@ Published spotlights cover Cattails, Dragonfish Armor, Koi Fish, The T Bros and 
 
 Feature metadata, artwork provenance and publishing steps are tracked in [the spotlight workflow](docs/savagecraft-showcase.md).
 
+The wiki now publishes from the dedicated [SavageCraft-Wiki repository](https://github.com/bsavage81/SavageCraft-Wiki) on GitHub Pages. Existing article anchors and the Coastal Craft wiki route resolve to the same entries at the new address.
+
 ## Future phases
 
 - Review historical details and additional archive media as attribution and publication approval become available.

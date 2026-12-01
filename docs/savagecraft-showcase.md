@@ -8,7 +8,7 @@
 
 ## Initial sources
 
-The confirmed 1.1.0 baseline and feature provenance come from the [SavageCraft changelog](https://github.com/bsavage81/SavageCraft/blob/99b678197811d4a62a06c952b6ca596b9e95cb3f/CHANGELOG.md), [1.1.0 source](https://github.com/bsavage81/SavageCraft/tree/78720daa60) and [hosted SavageCraft Wiki](https://savagecraft-player-guide.bsavage81.chatgpt.site/). Gameplay claims also draw on the release's recipes, spawn rules, equipment scripts and character registry. The armor spotlight links to the wiki's scale entry.
+The confirmed 1.1.0 baseline and feature provenance come from the [SavageCraft changelog](https://github.com/bsavage81/SavageCraft/blob/99b678197811d4a62a06c952b6ca596b9e95cb3f/CHANGELOG.md), [1.1.0 source](https://github.com/bsavage81/SavageCraft/tree/78720daa60) and [SavageCraft Wiki](https://bsavage81.github.io/SavageCraft-Wiki/). Gameplay claims also draw on the release's recipes, spawn rules, equipment scripts and character registry. The armor spotlight links to the wiki's scale entry.
 
 The hero reuses the Coastal Craft Season 10 spawn panorama at `assets/images/heroes/season-10-spawn.webp`. These files are byte-for-byte copies from SavageCraft commit `78720daa60`.
 
