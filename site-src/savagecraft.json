@@ -1,0 +1,166 @@
+{
+  "wikiUrl": "https://savagecraft-player-guide.bsavage81.chatgpt.site/",
+  "realmBaseline": {
+    "version": "1.1.0",
+    "confirmed": "November 19, 2026"
+  },
+  "features": [
+    {
+      "id": "cattails",
+      "title": "Cattails",
+      "category": "Farming and Resources",
+      "summary": "Gather shoreline fiber and turn it into an entire set of building materials.",
+      "artwork": [
+        [
+          "cattail-fiber.png",
+          "Cattail Fiber inventory sprite"
+        ],
+        [
+          "fiber-block.png",
+          "Fiber block texture"
+        ],
+        [
+          "fiber-thatch.png",
+          "Fiber thatch texture"
+        ]
+      ],
+      "wikiAnchor": "cattail",
+      "published": "2026-12-01",
+      "featured": true,
+      "related": [
+        "koi-fish",
+        "the-t-bros"
+      ],
+      "verifiedRelease": "1.1.0",
+      "content": [
+        "Cattails give waterside builds a warm, woven palette. Their fiber is the starting point for the Fiber Building Set.",
+        "Look for cattails along suitable shorelines. Use shears on larger green plants to gather fiber, or plant cattail seeds near source water to grow your own patch.",
+        "Use the fiber for string or work it into woven blocks, thatch, lattice and mats. The building set also includes signs, doors and rideable fiber rafts."
+      ]
+    },
+    {
+      "id": "dragonfish-armor",
+      "title": "Dragonfish Armor",
+      "category": "Weapons and Equipment",
+      "summary": "Craft scale armor with individual benefits that activate in water.",
+      "artwork": [
+        [
+          "dragonfish-chestplate.png",
+          "Dragonfish Chestplate inventory sprite"
+        ],
+        [
+          "dragonfish-helmet.png",
+          "Dragonfish Helmet inventory sprite"
+        ],
+        [
+          "dragonfish-boots.png",
+          "Dragonfish Boots inventory sprite"
+        ]
+      ],
+      "wikiAnchor": "heart",
+      "published": "2026-12-01",
+      "featured": true,
+      "related": [
+        "koi-fish",
+        "cattails"
+      ],
+      "verifiedRelease": "1.1.0",
+      "content": [
+        "Each piece of Dragonfish Armor has its own water-activated effects. You can equip just the piece you need for a dive.",
+        "Dragonfish drop scales. Gather the scales and use a crafting table to turn them into armor.",
+        "Wear the helmet for Night Vision and Water Breathing while your head is submerged. The chestplate grants Haste and Resistance in water, the leggings grant Health Boost, and the boots grant Speed."
+      ]
+    },
+    {
+      "id": "koi-fish",
+      "title": "Koi Fish",
+      "category": "Creatures and Wildlife",
+      "summary": "Bring patterned koi home and raise them in a pond of your own.",
+      "artwork": [
+        [
+          "koi-bucket.png",
+          "Bucket of Koi inventory sprite"
+        ],
+        [
+          "koi.png",
+          "Raw Koi inventory sprite"
+        ]
+      ],
+      "wikiAnchor": "fish-care",
+      "published": "2026-12-01",
+      "featured": true,
+      "related": [
+        "cattails",
+        "dragonfish-armor"
+      ],
+      "verifiedRelease": "1.1.0",
+      "content": [
+        "Koi bring varied colors and patterns to a pond. A water bucket lets you move a fish while preserving its appearance.",
+        "Look for koi in water in Cherry Grove biomes. Bring a water bucket to take a fish back to a prepared pond.",
+        "Use Fish Food to tame adults and breed a compatible pair. Koi can also pair with carp. Raise the resulting young through the egg and fry stages."
+      ]
+    },
+    {
+      "id": "the-t-bros",
+      "title": "The T Bros",
+      "category": "Characters and Trading",
+      "summary": "Get to know Tim, Tom and Tam, three merchants with different specialties.",
+      "artwork": [
+        [
+          "tim.png",
+          "Tim’s in-game portrait"
+        ],
+        [
+          "tom.png",
+          "Tom’s in-game portrait"
+        ],
+        [
+          "tam.png",
+          "Tam’s in-game portrait"
+        ]
+      ],
+      "wikiAnchor": "shops",
+      "published": "2026-12-01",
+      "featured": false,
+      "related": [
+        "the-captain",
+        "cattails"
+      ],
+      "verifiedRelease": "1.1.0",
+      "content": [
+        "Each brother has his own stock and remembers how well he knows you. Tim carries general supplies, Tom handles equipment and valuables, and Tam sells sealed treasure caches.",
+        "Talk to the brothers where they’ve been placed on the realm. Choosing Trade and interacting again opens the trading screen when stock is available.",
+        "Build relationships through conversation and favors to open up broader stock. Bring Coastal Coins for custom offers and check what each merchant has on hand."
+      ]
+    },
+    {
+      "id": "the-captain",
+      "title": "The Captain",
+      "category": "Characters and Trading",
+      "summary": "Meet the in-game mentor who helps new players get started on Coastal Craft.",
+      "artwork": [
+        [
+          "captain.png",
+          "The Captain’s in-game portrait"
+        ],
+        [
+          "captains-sword.png",
+          "Captain’s Sword inventory sprite"
+        ]
+      ],
+      "wikiAnchor": "captain",
+      "published": "2026-12-01",
+      "featured": false,
+      "related": [
+        "the-t-bros",
+        "dragonfish-armor"
+      ],
+      "verifiedRelease": "1.1.0",
+      "content": [
+        "The Captain is SavageCraft’s in-game mentor at Coastal Craft’s arrival area. Coastal Craft also uses a Discord bot named The Captain for community tools.",
+        "Speak to the Captain when you arrive. Each player can choose one starter kit from Hunter, Soldier, Builder and Explorer.",
+        "Once you’ve picked a kit, choose Set Sail when you’re ready to leave the arrival area and set your respawn point. You can talk to the Captain again for guidance after departure."
+      ]
+    }
+  ]
+}

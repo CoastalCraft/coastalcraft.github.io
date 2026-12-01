@@ -107,7 +107,7 @@ p, .note { color: var(--muted); }
 .faq summary { cursor: pointer; font-weight: 700; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding-block: 2rem; }
 .footer-inner nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; font-size: .9rem; }
-@media (max-width: 54rem) {
+@media (max-width: 60rem) {
   .header-inner { flex-wrap: wrap; min-height: 4.5rem; padding-block: .65rem; }
   .site-nav { flex: 1 0 100%; display: grid; }
   .nav-group ul { position: static; min-width: 0; box-shadow: none; margin: .25rem 0; padding-left: .8rem; }

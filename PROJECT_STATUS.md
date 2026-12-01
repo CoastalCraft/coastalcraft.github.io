@@ -62,10 +62,18 @@ All ten season galleries and overview previews now read independently published 
 
 The publishing contract is in `GALLERY_INTEGRATION.md`, with the machine-readable schema in `docs/gallery-manifest.schema.json`. Routine gallery updates use a manifest and optimized images. The bot and Realm Story workflows are outside this phase. Local Chromium checks passed at desktop and mobile widths, including manifest-only additions and removals, ordering, plain-text rendering, lazy thumbnails and lightbox controls.
 
+## Phase 4: SavageCraft showcase
+
+The SavageCraft navigation menu opens the overview, Meet the Feature index and hosted wiki. The former wiki route and homepage bookmark still resolve to the wiki. The showcase uses the Season 10 spawn panorama and original SavageCraft artwork from the verified 1.1.0 source.
+
+Published spotlights cover Cattails, Dragonfish Armor, Koi Fish, The T Bros and The Captain. Betta Fish and Aquarium Glass are documented as 1.2.0 release-candidate features. The repository has newer source revisions, with no GitHub Release or owner-confirmed shipment found for those features. The overview shows the last owner-confirmed realm baseline, dated November 19, 2026. The hosted wiki has a Dragonfish Scales entry and no dedicated armor entry.
+
+Feature metadata, artwork provenance and publishing steps are tracked in [the spotlight workflow](docs/savagecraft-showcase.md).
+
 ## Future phases
 
 - Review historical details and additional archive media as attribution and publication approval become available.
 - Review approved Google Sites material for future migration.
 - Confirm the existing Apps Script embed shows its access-code field in a live browser.
-- Integrate the SavageCraft wiki, The Captain realm status, player activity and season leaderboards.
+- Integrate The Captain realm status, player activity and season leaderboards.
 - Develop the news, build highlights, events and realm and addon update publishing workflow.

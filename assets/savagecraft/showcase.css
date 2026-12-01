@@ -1,0 +1,63 @@
+.savagecraft {
+  --sc-ink: #f6f2e8;
+  --sc-muted: #d0dacd;
+  --sc-green: #aacdb6;
+  --sc-gold: #ebba62;
+  --sc-line: #53695c;
+  background: #141e1a;
+  color: var(--sc-ink);
+}
+.savagecraft :is(h1, h2, h3) { color: var(--sc-ink); }
+.savagecraft h1 { font-size: clamp(2.8rem, 8vw, 6rem); letter-spacing: -.045em; }
+.savagecraft p { color: var(--sc-muted); }
+.savagecraft a:hover { color: var(--sc-gold); }
+.savagecraft :focus-visible { outline-color: var(--sc-gold); }
+.savagecraft .breadcrumbs { margin-bottom: 1.55rem; }
+.sc-hero {
+  background: linear-gradient(90deg, #101c16fa 5%, #101c16e8 36%, #101c1640 100%),
+    linear-gradient(0deg, #101c16dd, transparent 48%),
+    url('/assets/images/heroes/season-10-spawn.webp') center / cover;
+  border-bottom: 1px solid var(--sc-line);
+}
+.sc-hero-inner { padding-block: 1.75rem; position: relative; }
+.sc-hero-copy { max-width: 38rem; padding-block: clamp(1.25rem, 5vw, 4.5rem); }
+.sc-hero-copy > p, .sc-intro > p, .sc-article-head p { max-width: 51ch; font-size: clamp(1.025rem, 2vw, 1.25rem); }
+.sc-logo { width: clamp(4.5rem, 11vw, 7rem); height: auto; margin-bottom: 1.1rem; border: 1px solid var(--sc-line); }
+.sc-hero-credit { display: block; margin-top: .8rem; font-size: .875rem; text-align: right; color: var(--sc-ink); }
+.sc-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
+.sc-button { display: inline-block; border: 1px solid var(--sc-gold); padding: .65rem 1rem; background: var(--sc-gold); color: #1d2119; font-weight: 750; text-decoration: none; }
+.savagecraft .sc-button:hover { background: var(--sc-ink); color: #1d2119; }
+.sc-button-secondary { background: #141e1a; color: var(--sc-ink); border-color: var(--sc-line); }
+.sc-section h2 { margin-bottom: 1.2rem; }
+.sc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: 1.25rem; padding: 0; margin: 0; list-style: none; }
+.sc-card { position: relative; background: #1e2d25; border: 1px solid var(--sc-line); }
+.sc-card:focus-within, .sc-card:hover { border-color: var(--sc-gold); }
+.sc-card h3 a { text-decoration-thickness: 1px; }
+.sc-card h3 a::after { content: ''; position: absolute; inset: 0; }
+.sc-card-image, .sc-article-art, .sc-art-strip figure {
+  background: radial-gradient(ellipse at 50% 40%, #3c5643, #1b2b22 72%);
+  display: grid;
+  place-items: center;
+}
+.sc-card-image { min-height: 11rem; border-bottom: 1px solid var(--sc-line); padding: 1rem; }
+.sc-card-image img, .sc-article-art img, .sc-art-strip img { width: 6.5rem; height: 6.5rem; object-fit: contain; image-rendering: pixelated; }
+.sc-card-copy { padding: 1.2rem; }
+.savagecraft .sc-label { color: var(--sc-green); font-size: .875rem; font-weight: 700; margin: 0 0 .45rem; }
+.sc-intro { padding-bottom: 2.5rem; }
+.sc-join { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.35rem; background: #1e2d25; border-block: 1px solid var(--sc-line); padding: clamp(1.35rem, 4vw, 2.75rem); }
+.savagecraft .sc-version { font-size: .875rem; color: var(--sc-green); }
+.sc-article-head { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: 1.5rem; border-bottom: 1px solid var(--sc-line); padding-bottom: 1.75rem; }
+.sc-article figure { margin: 0; padding: 1rem; border: 1px solid var(--sc-line); text-align: center; }
+.sc-article-art img { width: 9rem; height: 9rem; }
+.sc-article figcaption { color: var(--sc-muted); font-size: .875rem; margin-top: .65rem; }
+.sc-article-body { max-width: 67ch; padding-top: 1.75rem; }
+.sc-article-body h2 { font-size: clamp(1.5rem, 4vw, 2.15rem); }
+.sc-article-body section { margin-bottom: 1.5rem; }
+.sc-art-strip { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.75rem; }
+.sc-art-strip figure { flex: 0 1 13rem; }
+@media (max-width: 40rem) {
+  .sc-hero { background-image: linear-gradient(90deg, #101c16f5, #101c1690), linear-gradient(0deg, #101c16dd, transparent 48%), url('/assets/images/heroes/season-10-spawn.webp'); }
+  .sc-article-head { grid-template-columns: 1fr; }
+  .sc-article-art img { width: 7rem; height: 7rem; }
+  .sc-art-strip figure { flex: 1 1 8rem; }
+}

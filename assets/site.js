@@ -5,7 +5,7 @@
   if (!navigation || !menu) return;
 
   const groups = [...navigation.querySelectorAll('.nav-group')];
-  const mobile = window.matchMedia('(max-width: 54rem)');
+  const mobile = window.matchMedia('(max-width: 60rem)');
 
   function closeGroups(except) {
     for (const group of groups) {

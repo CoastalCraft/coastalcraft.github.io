@@ -94,7 +94,7 @@
   {
     "path": "/resources/savagecraft/",
     "title": "SavageCraft Wiki",
-    "description": "SavageCraft adds creatures, crops, gear and characters to the realm. The wiki is forthcoming on this site.",
+    "description": "Open the official SavageCraft Wiki for gameplay documentation.",
     "legacy": [
       "savagecraft"
     ]
